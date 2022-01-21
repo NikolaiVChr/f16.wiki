@@ -1,4 +1,5 @@
-# Radar Warning Receiver
+# Radar Warning Receiver and EWS suite
+## The display
 The round display above left MFD display is a Radar Warning Receiver.
 
 It works by sorting the threats to you.
@@ -15,4 +16,12 @@ For something to show up in the RWR at all these conditions must be met:
 
 Notice that the RWR can sometimes pick up threats much further away than your radar is capable off.
 
-If someone is locking you up, you will also hear a buzz sound constantly, until you no longer are locked up, also if a wingman locks you up. It's normal procedure if you think a wingman has locked you up, to call out 'Buddy spike' over the comms. If he say he has not, then you know it's perhaps a hostile lock. AIM-9 IR locks with radar off, it will not give you any warning before launch.
+## Audio
+- If someone is locking you up ([[STT|FCR]] or similar), you will also hear a buzz sound constantly, until you no longer are locked up, also if a friendly locks you up. This buzz can vary depending on for example which kind of SAM is locking you up. It's normal procedure if you think a wingman has locked you up, to call out 'Buddy spike' over the comms. If he say he has not, then you know it's perhaps a hostile lock. AIM-9 IR locks with radar off will not give you any warning before launch.
+- Betty might call out `Missile missile` if there is an incoming radar guided (fox 3) missile. (MAW system)
+- The missile launch warning (MLW) system might warn you if there is a nearby ignition from a launch. It does not descriminate between hostile and [[datalink|Datalink]] launches, so be sure to call out Fox 1/2/3 when you release, to not panic your wingmen.
+
+## Counter-measures
+Press `q` to release 1 flare and 1 chaff (at same time). Or set the setting to AUTO on the knob on the EWS panel.
+
+Betty will say `Chaff Flare` at successful release.
