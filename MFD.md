@@ -1,8 +1,8 @@
-# MFDs (Multi Function Displays)
+# Multi Function Displays
 
 The BRT and CON switches on the MFD mount corners can be used to adjust brightness and contrast.
 
-GAIN is only used in FCR GM mode.
+GAIN is only used in [[FCR GM mode|Radar GM Mode]].
 
 
 ## Main Menu
