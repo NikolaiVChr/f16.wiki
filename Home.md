@@ -1,4 +1,4 @@
-Welcome to the Flightgear F-16 wiki!
+Welcome to the Flightgear F-16 manual!
 
 [[Download and Install guide|Installation instructions]]
 
