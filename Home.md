@@ -14,4 +14,4 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Various Controls]]
 
-[[Dogfight Mode]]
+[[Combat]]
