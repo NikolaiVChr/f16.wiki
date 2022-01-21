@@ -7,7 +7,7 @@ There is no fixed landing speed. Landing is to be performed by controlling the A
 If the runway is wet, icy or short use the dragchute (if installed, key 'o') or hook if the runway has arrestor cables.
 
 ### HOOK
-The hook is toggled with key `shift-L` or the cockpit control.
+The hook is toggled with key `CTRL-h` or the cockpit control.
 
 Make sure all 3 wheel are on the runway when you catch the wire. And also throttle in idle. Maximum 150-160 kt. Brakes off and try to hit the cable in the center.
 
