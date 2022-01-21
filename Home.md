@@ -26,3 +26,5 @@ Welcome to the Flightgear F-16 manual!
 [[Tests]]
 
 [[Combat]]
+
+[Discord server](https://discord.gg/bRjT5HY) for development and chat about the F-16.
