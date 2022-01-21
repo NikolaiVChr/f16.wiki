@@ -1,5 +1,6 @@
 # Variants
 ## Engines and Aerodynamics
+```
 - F-16E Block 60            : 19000/32500 lbf. Large horz. tail (mod. aero data).
 - F-16CJ Block 52           : 17800/29000 lbf. Large horz. tail (mod. aero data).
 - F-16CJ Block 50           : 17000/29000 lbf. Large horz. tail (mod. aero data).
@@ -16,7 +17,7 @@
 - F-16 Simplified           : 17800/29000 lbf. 
                               Uses custom FBW, which can be switched off, made for FG and aero data.
                               It is a simplified version of the other versions.
-
+```
 The engines vary not only in thrust, but also in fuel consumption. Furthermore they differ in empty
 weight. Different Blocks have different sets of cockpit panels, MFDs and HSI/EHSI, alongside other
 changes. There is also small changes in tail for different variants with and without braking chute.
