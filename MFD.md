@@ -17,7 +17,7 @@ Clicking on button (OBS) next to a station will select Store Management System p
 See [[Radar|FCR]]
 
 ## HSD Page
-Horizontal Situation Display. Shows route, aircraft on datalink, bullseye, threat-circles, mark points and radar target that has ground-track info.
+Horizontal Situation Display. Shows [[route|Navigation]], aircraft on [[datalink|Datalink]], bullseye, [[threat-circles, mark points|GPS Points]] and [[radar|FCR]] target that has ground-track info.
 - DEP: Depressed ownship in display.
 - CEN: Centered ownship in display.
 - CPL: Range will follow radar distance so that entire radar range is within the HSD.
