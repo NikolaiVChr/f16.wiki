@@ -1,5 +1,6 @@
 Welcome to the Flightgear F-16 manual!
 
+
 [[Download and Install guide|Installation instructions]]
 
 [[Starting F-16 from Flightgear Launcher|Launch F-16]]
