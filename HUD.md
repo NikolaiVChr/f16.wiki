@@ -1,0 +1,42 @@
+# Head Up Display
+The speed in the HUD is calibrated airspeed per default, and always when gear is commanded down. It can be switched on the HUD control panel right of the flightstick.
+
+## Text upper left side:
+- Current G force.
+--- symbol, meaning the HUD is sensor of interest (SOI).
+
+## Text left side:
+- 'NAV' or 'ARM' depending on masterarm. But 'BRAKES' if parking brakes are on, and 'F 20 G' if
+--- gear is deployed, 'F' for flaps, '20' for 20 deg extended and 'G' for gears down.
+- Mach number.
+- Max G-Force number achieved. Can be reset using WARN RESET switch located on the ICP (center control panel with the number buttons on it).
+- Selected weapon.
+- Blinking FUEL if bingo fuel.
+- Direction and distance to you from bullseye.
+
+## Text Right side:
+- AR XXXXX is the CARA radar altimeter altitude above ground.
+- CARA ALOW.
+- B XX.X is slant range to steerpoint. Callsign if masterarm.
+- ETA to next steerpoint. TA XX if masterarm on, XX stand for 1000s ft of target altitude.
+- 023>2 means 23 NM to next steerpoint number 2. F034.2 if masterarm on, means 34.2 NM in slant range to target.
+- Type of target if masterarm on.
+
+## ext Center:
+- LIMIT if Vne exceeded. Be careful, exceeding Vne has high chance of damaging the aircraft.
+- NO RAD if the aircraft radar is off.
+- FLY UP if collision with terrain is emminent.
+- FUEL if bingo. This can be clicked away using WARN RESET switch located on the ICP (center control panel with the number buttons on it).
+- WARN if a serious flight control issue is detected. This can be clicked away using WARN RESET switch located on the ICP (center control panel with the number buttons on it).
+
+## Text Bottom
+- Here DED DATA will be shown, if enabled. Or PFLD if that has been selected.
+  
+## Localizer in HUD
+- HSI: To enable localizer in HUD turn the mode knob on centerpanel left of the HSI.
+- EHSI: To enable localizer in HUD click the 'M' knob on centerpanel EHSI.
+- It can show both glidepath and ILS, with vertical and horizontal lines.
+- If a line is centered on the FPM and segmented it means it's invalid.
+- If a line is not centered but segmented it means it's valid but out of range.
+- If a line is not segmented, it's in range and valid.
+- Keep the lines centered on the FPM to aim for the localizer beams.
