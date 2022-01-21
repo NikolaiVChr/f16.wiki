@@ -53,3 +53,6 @@ South Korea 20 and 50/52.
 Polish in block 50/52.
 
 Israeli in block 10, 40 and 50/52.
+
+Block 30 cockpit:
+![b30](images/b30.png)
