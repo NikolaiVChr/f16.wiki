@@ -35,7 +35,7 @@ Where the cursor is, the coverage is -8000ft to 17000ft. That's indicated right 
 
 The mode is TWS (track while scan), which can show headings of multiple targets at once. But that mode require 2 scans per target to get the heading. And has max of 80nm.
 
-![image](https://user-images.githubusercontent.com/3764194/146894725-bd08181d-e877-4cd8-96ef-d9003931432a.png)
+<img src="https://user-images.githubusercontent.com/3764194/146894725-bd08181d-e877-4cd8-96ef-d9003931432a.png" width="700">
 
 In the above picture notice the 2 `T` one at bottom and one at left side. Those represent the radar disc movement, sideways and up/down.
 
@@ -51,7 +51,8 @@ You can hide in ground clutter if you fly perpendicular to the F16 with some luc
 White when the radar hit return comes in, then it fades to black.
 
 On the CNTL page you can set how many history bleps of that kind it should show.
-![image](https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png)
+
+<img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="400">
 
 ## STT and FTT modes
 Single Target Track and Fixed Target Track.
@@ -75,14 +76,14 @@ Range while Search is used for finding targets. Its the default submode in CRM m
 
 Once you lock something up with `l` you will enter RWS-SAM submode.
 #### SAM - Situation Awareness Mode
-![image](https://user-images.githubusercontent.com/3764194/146895402-b7234ea6-05dd-431d-8f71-1f3da3eb56d2.png)
+<img src="https://user-images.githubusercontent.com/3764194/146895402-b7234ea6-05dd-431d-8f71-1f3da3eb56d2.png" width="700">
 
 This mode you enter from RWS when locking something up (once). Its called RWS-SAM. It will show your lock but also search targets around it. Note that it will still only say RWS, not RWS-SAM, you have recognize that its in SAM mode by the fact that a target is circled.
 
 If you lock the lock up once more you get into STT mode, where the radar will super focus only on the target. (AIM-7 needs that). (AIM-120 just need the SAM lock)
 ### TWS
 TWS mode, the one with circle around is the target that the missile will go after:
-![image](https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png)
+<img src="https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png" width="700">
 
 
 It can track up to 10 like that.
