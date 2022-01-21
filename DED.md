@@ -1,4 +1,4 @@
-# DED
+# Data Entry Display
 The DED is the small display above the right color MFD or just right of the HUD. The ICP (the panel below the HUD) can control the DED. The DED can also be brought up on the HUD, set the switch on the left side of the flightstick to DED DATA.
 
 ![ded](images/ded-1.png)
