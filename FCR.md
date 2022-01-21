@@ -26,12 +26,10 @@ With the cursor you can move the sideways coverage (when you are not in full 60 
 
 So 4 bars will scan double as much (vertically) than 2 bars. But 2 bars scans faster, because the disc don't have to move through all 4 bars, only 2.
 
-So in the picture below, I have set it to A2 (which is 20+ deg to each side of the cursor).
+So in the picture below, I have set it to A2 (which is 25 deg to each side of the cursor).
 3B which is 3 bars.
 
 Where the cursor is, the pattern covers from -8000ft to 17000ft. That's indicated right of the cursor.
-
-The mode is TWS (track while scan), which can show headings of multiple targets at once. That mode require 2 scans per target to get the heading. And has max of 80nm.
 
 <img src="https://user-images.githubusercontent.com/3764194/146894725-bd08181d-e877-4cd8-96ef-d9003931432a.png" width="500">
 
@@ -80,17 +78,20 @@ This mode you enter from RWS when locking something up (once). Its called RWS-SA
 
 If you lock the lock up once more you get into STT mode, where the radar will super focus only on the target. (AIM-7 needs that). (AIM-120 just need the SAM lock)
 ### TWS
-TWS mode, the one with circle around is the target that the missile will go after:
-<img src="https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png" width="500">
-
+TWS can show headings of multiple targets at once. This mode require 2 scans per target to get the heading. And has max of 80nm.
 
 It can track up to 10 like that.
 
-The one at the left is seen because the radar beam has some degrees coverage itself so can track a couple of degrees outside the boundaries.
+Looking at the pic below, the target at the left is seen because the radar beam has some degrees coverage itself so can track a couple of degrees outside the boundaries.
 
 So beside showing heading, this is very similar to RWS-SAM mode.
 
 Key `y` is for TWS mode only. To switch between the 10 trackable targets.
+
+The one with circle around is the target that the missile will go after:
+
+<img src="https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png" width="500">
+
 ### LRS
 Same principles as RWS, but with slower scan rate and longer range.
 Also has a SAM submode.
