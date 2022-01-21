@@ -7,7 +7,7 @@ There is no fixed landing speed. Landing is to be performed by controlling the A
 If the runway is wet, icy or short use the dragchute (if installed, key 'o') or hook if the runway has arrestor cables.
 
 ### ILS
-See [[HUD#ILS]].
+See [[Localizer in HUD|HUD#Localizer in HUD]].
 
 ### HOOK
 The hook is toggled with key `CTRL-h` or the cockpit control.
