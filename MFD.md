@@ -10,11 +10,15 @@ Clicking on button (OBS) next to a station will select it. Each station has 2 or
 [[Radar|FCR]]
 
 ## page HSD
-Horizontal situation display. Shows route, wingmen and designated radar target.
+Horizontal situation display. Shows route, wingmen, bullseye, threat-circles, mark points and radar target that has ground-track info.
 - DEP: Depressed ownship in display.
 - CEN: Centered ownship in display.
-- CPL: Range will follow (approx) radar distance.
+- CPL: Range will follow radar distance so that entire radar range is within the HSD.
 - DCPL: Range can be set independently of radar range by clicking on the up/down arrows.
+
+In F-16 menu you can load Lines 1 (full drawn) and Lines 2 (segmented) in Preplanning Dialog. Those will also be shown on the HSD.
+
+![hsd](images/hsd-1.png)
 
 ## page WPN
 Details about current selected weapon(s).
