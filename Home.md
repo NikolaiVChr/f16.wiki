@@ -14,4 +14,6 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Various Controls]]
 
+[[FAILURES, FAULTS, CAUTIONS and WARNINGS|Warnings]]
+
 [[Combat]]
