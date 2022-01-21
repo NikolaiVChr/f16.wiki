@@ -4,4 +4,6 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Variants and their liveries|Variants and their liveries]]
 
+[[FLIR in HUD|FLIR]]
+
 [[Radar GM Mode|Radar: GM Mode]]
