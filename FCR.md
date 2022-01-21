@@ -57,7 +57,7 @@ This is commonly referred to as having locked up a target. Or hard lock.
 
 The radar will scan very aggressively around the target to be sure its not lost.
 
-At the top are four numbers; Target aspect, and L/R for which wing is closest to ownship. Target Heading. Target speed (kt). Closing speed (kt).
+At the top are four numbers when in STT; Target aspect, and L/R for which wing is closest to ownship. Target Heading. Target speed (kt). Closing speed (kt).
 ## CRM - Combined Radar Mode
 CRM is the Air to Air modes.
 
@@ -93,30 +93,34 @@ The one with circle around is the target that the missile will go after:
 <img src="https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png" width="500">
 
 ### LRS
-Same principles as RWS, but with slower scan rate and longer range.
-Also has a SAM submode.
+Same principles as RWS, but with slower scan rate and more sensitive, so can pick up smaller RCS.
+
+Also has a SAM submode like RWS.
 ### VSR
-Velocity Search.
+Velocity Search. Even more sensitive than LRS.
 
 Up/down in the MFD display is the closing speed. Note the speed indicator ticks appearing in right side of display. 1000 kt is at top, 0 kt at bottom.
 Sideways is angle like the other CRM modes.
 
 Targets have to be scanned twice to appear. Notice every second time the scan goes slower (alert scan) and then faster (confirm scan).
+
 Since this mode can detect targets further away than STT its not sure that you can lock up far away targets from this mode. You can try, but might not work.
 ## ACM Mode
 Mainly for [[Combat]] within visual range.
+
 More info: [[Radar ACM Modes]]
 ## SEA mode
 Contacts is shown as PPI display. So like a top-down look on the radar field.
+
 This mode will only search for ships/boats.
 ## GM Mode
 Contacts is shown as PPI display. So like a top-down look on the radar field.
+
 More info: [[Radar GM Mode]]
 ## GMT Mode
 Contacts is shown as PPI display. So like a top-down look on the radar field.
+
 This mode will only search for moving surface contacts.
-
-
 
 ## FAQ
 
