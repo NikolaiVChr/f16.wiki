@@ -11,7 +11,7 @@ On some pages, values can be input. A value that is selected and ready to be cha
 
 If the input are letters, use `0` on ICP to cycle the value. If the input are numbers, use the numpad on the ICP to enter the number, then depress ENTR.
 
-![ded](images/ded-2.png)
+![ded](images/ded-2.png?s=400)
 
 ## HACK Timer on TIME page
 The DED has a built-in stopwatch. To access this, use key 6 ("TIME") on the ICP to select TIME page. Then use the up arrow button on the ICP to start the HACK timer. The up arrow button toggles the timer while the down arrow button resets it.
