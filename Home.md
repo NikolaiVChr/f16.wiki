@@ -7,8 +7,6 @@ Welcome to the Flightgear F-16 manual!
 
 [[Variants and their liveries|Variants and their liveries]]
 
-[[Keyboard Shortcuts]]
-
 [[Starting the Aircraft]]
 
 [[Takeoff and Landing]]
