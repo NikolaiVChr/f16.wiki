@@ -64,6 +64,8 @@ To enter these modes click `l` when cursor is over a blep. Note that for RWS/LRS
 
 At the top are four numbers when in STT; Target aspect, and L/R for which wing is closest to ownship. Target Heading. Target speed (kt). Closing speed (kt).
 
+STT mode will alert the contact's [[RWR]] that you have locked him up.
+
 To exit STT or FTT use key `l` again while cursor is not over any designation or blep.
 
 ## Carrying designation over to another radar mode
