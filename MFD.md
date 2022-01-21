@@ -28,7 +28,7 @@ In F-16 menu you can load Lines 1 (full drawn) and Lines 2 (segmented) in [[Prep
 ![hsd](images/hsd-1.png)
 
 ## WPN Page
-Details about current selected weapon(s).
+Details about current selected [[weapon(s)|Weapons]].
 
 ![hsd](images/wpn-1.png)
 
