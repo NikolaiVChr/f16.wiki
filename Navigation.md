@@ -9,9 +9,9 @@ For details on route-manager see: [Wiki link](https://wiki.flightgear.org/Route_
 ### HUD
 The [[HUD]] has several aids for following route.
 ### HSD
-The HSD will show the route and each steerpoint.
+The [[HSD|MFD]] will show the route and each steerpoint.
 ### DED
-DED has a STPT page where you can view the coordinates of each steerpoint in the route.
+[[DED]] has a STPT page where you can view the coordinates of each steerpoint in the route.
 
 It also has CRUS page that will show how much fuel you will have left when reaching destination.
 ## HSI and EHSI
