@@ -1,24 +1,24 @@
 ## AIMING THE CANNON
-Once you have selected cannon and master-arm switch is ON, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the HUD. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
+Once you have selected cannon and master-arm switch is ON, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
 The sides of the funnel is computed for a 35 ft wingspan, so if you are aiming at a larger or smaller aircraft you need to compensate for that. The 35 ft wingspan can be changed on the MAN page in the [[DED]].
 
 ## RELEASING ORDNANCE
-First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Thirdly select the arm (use 'w' key or click buttons 'A-A' or 'A-G' under the [[HUD]]). Fourthly make sure a target is designated, unless you want to use unguided bombs, then a target is not needed.
+First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Thirdly select the arm (use 'w' key or click buttons 'A-A' or 'A-G' under the [[HUD]]). Fourthly make sure a target is designated, unless you want to use unguided bombs in CCIP mode, then a target is not needed.
 
 ### Bombs
 - For GBU-12 and GBU-24 make sure laser is armed.
 - Release mode can be set with WPN page, options are CCIP and CCRP.
   - CCRP: When getting close to target a vertical line will appear in the HUD. Align flight path indicator on the line, when a small horizontal line on that line starts dropping down and reaches another line then it's time to release (key 'e' or 'trigger').
   - CCIP: A line from FPM to a round pipper is displayed when close enough to the ground, maneuver the pipper to be over the target and release (key 'e' or 'trigger').
-- SGL or PAIR mode can be set on WPN MFD page.
+- SGL or PAIR mode can be set on WPN [[MFD]] page.
   - SGL: single release.
   - PAIR: double release.
-- RP (ripple release) can be set on WPN MFD page.
+- RP (ripple release) can be set on WPN [[MFD]] page.
   - The number is how many subsequent releases should be done.
   - If RP is greater than 1, then you can also in same [[MFD]] page set distance in ft between releases.
 
 ### AGM-154A JSOW (Joint Standoff Weapon)
-- Long range guided glide bomb. Can be launched by either inputing GPS coordinates in the "Program Target" dialog for a desired spot, or against a TOO (Target Of Opportunity) with a targeting pod (TGP) lock (see section below). Operational range varies from 70 NM max with GPS to about 34 NM max with TGP lock. Optimal release envelopes are as follows:
+- Long range guided glide bomb. Can be launched by either inputting GPS coordinates in the "Program Target" dialog for a desired spot, or against a TOO (Target Of Opportunity) with a [[targeting pod (TGP)|TGP]] lock. Operational range varies from 70 NM max with GPS to about 34 NM max with TGP lock. Optimal release envelopes are as follows:
   - GPS lock: Release at or above FL420 with speed at or above M1.6 (70 NM and closer).
   - [[TGP]] lock (TOO): Release at or above FL340 with speed at or above M1.3 (34 NM and closer).
 
