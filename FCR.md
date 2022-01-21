@@ -175,9 +175,13 @@ Nope, that mode auto sets the AZ depending on range.
 That will happen when it gets closer than 3 nm.
 
 **Which CRM mode can see a target furthest out?**
+
 1 - VSR
+
 2 - LRS
+
 3 - RWS
+
 4 - TWS
 
 **Which ACM mode should I use?**
