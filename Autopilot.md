@@ -12,7 +12,13 @@ Notice that even when A/P is enabled you can control the airplane with the stick
   - STRG SEL: Follow route if its active
 
 ## Conditions that will disable the autopilot or prevent it from engaging
-- High alpha
-- ..this section need more info
+- High alpha (Higher than 15 degrees)
+- Refuelling door open
+- ALT FLAPS set
+- Gear down
+- Manual Pitch Override on
+- Trim / AP DISC Switch ON
+
+- ..this section may need more info
        
 For more detailed help, click the `?` button in top right corner of the autopilot dialog in the menu.
