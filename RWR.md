@@ -9,8 +9,6 @@ It works by sorting the threats to you.
 - Full blinking circle : hostile launch (2000Hz tone)
 - Hat above designation : airborne
 
-Use Link 16 in the menu to define your wingmen (up to 12), so they don't show up on RWR when there are other threats.
-
 For something to show up in the RWR at all these conditions must be met:
 - Be a threat.
 - Be picked up by your radar, OR having an active radar pointed your way, OR having transponder on and not be too far away.
