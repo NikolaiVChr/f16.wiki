@@ -8,6 +8,6 @@
 
 [[Data Entry Display (DED)|DED]]
 
-[[EHSI (in some blocks)|EHSI]]
+[[EHSI (in some blocks)|Various Controls#EHSI]]
 
 [[Pilot Fault List Display (PFLD)|Warnings#Fault system]]
