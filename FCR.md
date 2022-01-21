@@ -8,18 +8,31 @@ Note: The radar when started up goes through a Built In Test (BIT) for a couple 
 
 ## STT and FTT modes
 This is commonly referred to as having locked up a target. Or hard lock.
+
 The radar will scan very aggressively around the target to be sure its not lost.
 
-## CRM mode
-This is the Air to Air mode
+At the top are four numbers; Target aspect, and L/R for which wing is closest to ownship. Target Heading. Target speed (kt). Closing speed (kt).
+## CRM - Combined Radar Mode
+CRM is the Air to Air modes.
+
+Contacts is shown as B-scope radar display: Horizontal is relative bearing to targets, vertical is distance.
+- Ax: How much azimuth the radar shall cover, A6 is max (60 degs to each side).
+- xB: How much vertically the radar shall cover, 4B is max (around 15 degs).
+A small plus sign when something is lock is the point to aim for if you want to intercept the locked target.
+
 If has some submodes:
 ### RWS
 ### TWS
 ### LRS
+Same principles as RWS, but with slower scan rate and longer range.
 ### VSR
 ## ACM Mode
+[[Radar ACM Modes]]
 ## SEA mode
+Contacts is shown as PPI display. So like a top-down look on the radar field.
+This mode will only search for ships/boats.
 ## GM Mode
 [[Radar: GM Mode]]
 ## GMT Mode
-- CRM/SEA: B-scope radar display. Horizontal is relative bearing to targets, vertical is distance. A4: How much azimuth the radar shall cover, A4 is max (120 degs). 8B: How much vertically the radar shall cover, 8B is max (120 degs). A small plus sign when something is lock is the point to aim for if you want to intercept the locked target. At the top are two numbers. Target speed (kt) and closing speed (kt).
+Contacts is shown as PPI display. So like a top-down look on the radar field.
+This mode will only search for moving surface contacts.
