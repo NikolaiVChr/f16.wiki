@@ -4,12 +4,6 @@ You can find these in the FG F-16 menu. They contain various aircraft and experi
 MISSION PREPLANNING
 This menu item will bring up a dialog where you can load in threat circles for the MFD HSD page, input bullseye position, load lines for HSD (using GPX or flightgear's own route fileformat). You can also load kneeboards. For example kneeboards, look in the f16 folder under Kneeboards.
 
-MANUAL START
-See Menu->Help->Aircraft Checklists
-
-NOTE ON STARTING
-Starting the engine requires pressure in one or both JFS accumulators. If they are both drained then you must go into menu configuration and recharge them if on the ground. If in the air keep gliding with the EPU on and wait for the accumulators to be charged. Remember the EPU has only hydrazine for 10 minutes of operation if gliding too slow for significant windmilling.
-
 BITCHING BETTY
 That's the nickname of the annunciation voice. :) The control INTERCOM on left panel controls her volume.
 
