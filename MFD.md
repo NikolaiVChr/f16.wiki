@@ -16,7 +16,7 @@ Horizontal situation display. Shows route, wingmen, bullseye, threat-circles, ma
 - CPL: Range will follow radar distance so that entire radar range is within the HSD.
 - DCPL: Range can be set independently of radar range by clicking on the up/down arrows.
 
-In F-16 menu you can load Lines 1 (full drawn) and Lines 2 (segmented) in Preplanning Dialog. Those will also be shown on the HSD.
+In F-16 menu you can load Lines 1 (full drawn) and Lines 2 (segmented) in [[Preplanning Dialog]]. Those will also be shown on the HSD.
 
 ![hsd](images/hsd-1.png)
 
