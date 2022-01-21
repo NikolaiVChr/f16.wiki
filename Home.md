@@ -10,7 +10,7 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Takeoff and Landing]]
 
-[[FLIR in HUD|FLIR]]
+[[Displays]]
 
 [[Dogfight Mode]]
 
