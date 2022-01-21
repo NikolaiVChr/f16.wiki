@@ -19,7 +19,9 @@
                               It is a simplified version of the other versions.
 ```
 The engines vary not only in thrust, but also in fuel consumption. Furthermore they differ in empty
-weight. Different Blocks have different sets of cockpit panels, MFDs and HSI/EHSI, alongside other
+weight.
+
+Different Blocks have different sets of cockpit panels, MFDs and HSI/EHSI, alongside other
 changes. There is also small changes in tail for different variants with and without braking chute.
 
 ## Displays
@@ -27,7 +29,27 @@ Block 40 and 42 will have a different HUD called WAR HUD. Besides from looking d
 
 The MFDs (the two square displays) is monochrome green in block YF, 10 and 30.
 
+## Conformal Fuel Tanks
+
+Only block 50/52 and 60 support CFTs.
+
+They are tied to certain liveries, so if you want them, select a livery that uses them.
+
 ## Liveries
 Variants will have different sets of liveries that can be selected.
-As of 2022 January these are the choices:
 
+Most of the US aggressor liveries is in block 30.
+
+Greek and Turkish in block 30/50/52.
+
+US in all blocks, except 60.
+
+United Arab Emirates in block 60.
+
+Danish, Belgian, Dutch, Norwegian and Malaysia in block 10/20.
+
+South Korea 20 and 50/52.
+
+Polish in block 50/52.
+
+Israeli in block 10, 40 and 50/52.
