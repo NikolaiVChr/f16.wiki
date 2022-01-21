@@ -111,7 +111,7 @@ Contacts is shown as PPI display. So like a top-down look on the radar field.
 This mode will only search for ships/boats.
 ## GM Mode
 Contacts is shown as PPI display. So like a top-down look on the radar field.
-More info: [[Radar: GM Mode]]
+More info: [[Radar GM Mode]]
 ## GMT Mode
 Contacts is shown as PPI display. So like a top-down look on the radar field.
 This mode will only search for moving surface contacts.
