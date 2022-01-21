@@ -8,4 +8,6 @@ Firstly, click on STBY.
 
 Then just like on [[FCR]] page, you can use the cursor keys to move the TGP around, and likewise you can use key `l` to lock up.
 
-Per default its pointed towards next steerpoint. If something is selected on radar it will point to that though. A radar lock on ground targets might not be very accurate, so aim the TGP onto the target before you lock it.
+Per default its pointed towards next steerpoint. If something is selected on radar it will point to that though if the distance is not too large.
+
+You will notice in the TGP view on the MFD that a radar lock is not very accurate. So after selecting a radar target, use the TGP buttons (LEFT, RIGHT, UP, DOWN) or the cursor controls (Arrow keys) to aim better and click LOCK or 'l'. This will now make released ordnance hit more accurate. There is also keys to ZOOM and switch from narrow to wide field of view.
