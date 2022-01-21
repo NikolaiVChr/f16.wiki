@@ -4,11 +4,11 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Starting F-16 from Flightgear Launcher|Launch F-16]]
 
+[[Variants and their liveries|Variants and their liveries]]
+
 [[Starting the Aircraft]]
 
 [[Takeoff and Landing]]
-
-[[Variants and their liveries|Variants and their liveries]]
 
 [[FLIR in HUD|FLIR]]
 
