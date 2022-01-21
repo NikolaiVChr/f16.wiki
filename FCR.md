@@ -40,15 +40,18 @@ Click button above main mode to switch master mode.
 
 Click on the submode to switch submode.
 
-## Notching
-You can hide in ground clutter if you fly perpendicular to the F16 with some luck.
-
 ## Bleps
 White when the radar hit return comes in, then it fades to black.
 
 On the CNTL page you can set how many history bleps of that kind it should show (the `TGT HIS` option)
 
 <img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="300">
+
+## Chaff
+You can sometimes see chaff on the radar. It will produce bleps often seen as a trail after the releasing aircraft blep.
+To designate the aircraft using chaff, just lock up the blep at the head of the chaff trail.
+
+![chaff bleps](images/chaff-1.png)
 
 ## STT and FTT modes
 Single Target Track and Fixed Target Track.
@@ -57,7 +60,19 @@ This is commonly referred to as having locked up a target. Or hard lock.
 
 The radar will scan very aggressively around the target to be sure its not lost.
 
+To enter these modes click `l` when cursor is over a blep. Note that for RWS/LRS you have to do it twice, as you first go into SAM mode, and then into STT.
+
 At the top are four numbers when in STT; Target aspect, and L/R for which wing is closest to ownship. Target Heading. Target speed (kt). Closing speed (kt).
+
+To exit STT or FTT use key `l` again while cursor is not over any designation or blep.
+
+## Carrying designation over to another radar mode
+If you have something designated in a mode, and you switch modes, often the designation can be carried over.
+For example lock something up into RWS-SAM mode, switch to TWS, and it will still be designated.
+
+## Notching
+You can hide in ground clutter if you fly perpendicular to the F16 with some luck.
+
 ## CRM - Combined Radar Mode
 CRM is the Air to Air modes.
 
