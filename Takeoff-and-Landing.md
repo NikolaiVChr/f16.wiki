@@ -3,7 +3,13 @@ You can rotate around 150 kt when the aircraft is light. Be somewhat gentle on t
             
 ## LANDING
 There is no fixed landing speed. Landing is to be performed by controlling the Angle of Attack. A little AoA bracket will appear down in the HUD, keep the flight path indicator inside the bracket. The top of the bracket is 11 and bottom is 15 deg AoA, the optimum 13 deg AoA is in the middle. To help achieve and maintain that high AoA extend the speedbrakes. This also helps keeping a three degrees approach path. Notice that it can be hard to see the touchdown point when landing with that high AoA, raising the seat with key 'u' will help.
+
 If the runway is wet, icy or short use the dragchute (if installed, key 'o') or hook if the runway has arrestor cables.
+
+### HOOK
+The hook is toggled with key `shift-L` or the cockpit control.
+
+Make sure all 3 wheel are on the runway when you catch the wire. And also throttle in idle. Maximum 150-160 kt. Brakes off and try to hit the cable in the center.
 
 ### DRAGCHUTE
 Maximum recommended speed for deployment is 170 KIAS. Keys are 'o' to deploy, and 'O' to detach.
