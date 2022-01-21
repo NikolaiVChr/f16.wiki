@@ -40,3 +40,6 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 - If a line is not centered but segmented it means it's valid but out of range.
 - If a line is not segmented, it's in range and valid.
 - Keep the lines centered on the FPM to aim for the localizer beams.
+
+## FLIR in HUD
+[[FLIR in HUD|FLIR]]
