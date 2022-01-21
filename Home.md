@@ -12,6 +12,8 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Flying]]
 
+[[Autopilot]]
+
 [[Displays]]
 
 [[Various Controls]]
