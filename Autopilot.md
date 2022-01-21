@@ -3,11 +3,11 @@ Notice that even when A/P is enabled you can control the airplane with the stick
 
 ## The controls:
 - Pitch:
---- ALT HOLD: Hold current altitude
---- A/P OFF: Disable autopilot for both roll and pitch
---- ATT HOLD: Hold current pitch attitude
+  - ALT HOLD: Hold current altitude
+  - A/P OFF: Disable autopilot for both roll and pitch
+  - ATT HOLD: Hold current pitch attitude
 - Roll: HDG SEL: Hold current heading
---- ATT HOLD: Hold current roll attitude
---- STRG SEL: Follow route from Route Manager
+  - ATT HOLD: Hold current roll attitude
+  - STRG SEL: Follow route from Route Manager
        
 For more detailed help, click the ? button in top right corner of the autopilot dialog in the menu.
