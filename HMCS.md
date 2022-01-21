@@ -1,0 +1,21 @@
+# Helmet Mounted Cueing SYstem
+
+This is basically a HUD on the helmet visor.
+
+![hmcs](images/hmcs-1.png)
+
+## Turning it on
+
+For the blocks that support HMCS there is a SYMBOLOGY-INT knob below the EWS panel on left side of the cockpit. Turn it clockwise to enable the display.
+
+You will not see it when you look at HUD or down into cockpit.
+
+## Slaving radar
+
+You can use the HMCS to direct where the radar should look, by being in ACM-BORE mode in the [[FCR]].
+
+## Slaving AIM-9L and AIM-9M
+
+To enable this set the radar to standby (key `r`), select a sidewinder. Master-arm ON or SIM.
+
+![hmcs](images/hmcs-2.png)
