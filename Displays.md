@@ -1,12 +1,12 @@
 ## Head up Displays
-[[HUD]]
+[[Head up display (HUD)|HUD]]
 
 ## Head Down Displays
-[[MFD]]
+[[Multi-function displays (MFD)|MFD]]
 
-[[RWR]]
+[[Radar Warning Reciever (RWR)|RWR]]
 
-[[DED]]
+[[Data Entry Display (DED)|DED]]
 
 [[EHSI (in some blocks)|EHSI]]
 
