@@ -1,0 +1,1 @@
+[[https://github.com/NikolaiVChr/f16/blob/main/img/octocat.png|alt=footer]]
