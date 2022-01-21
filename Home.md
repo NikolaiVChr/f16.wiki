@@ -13,6 +13,8 @@ Welcome to the Flightgear F-16 manual!
 
 [[Flying]]
 
+[[Navigation]]
+
 [[Autopilot]]
 
 [[Displays]]
