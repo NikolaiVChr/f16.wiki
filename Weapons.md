@@ -30,4 +30,4 @@ This missle has greater range if it is cooled, that can be done on the MFD WPN p
 The trigger can be held for 2 seconds to fire AIM-9 or AIM-120 without a lock in MADDOG mode, where it will lock onto anyone it sees in its flightpath.
 
 ## TARGETING POD
-On the MFDs you can select TGP. This however only works if you have mounted one of the targeting pods and are airborne. Per default the targeting pod is fixed looking at some offset from your aircraft bore attitude. However if you select something with the radar it will, if the distance is not too large, look at that. You will notice in the TGP view on the MFD that a radar lock is not very accurate. So after selecting a radar target, use the TGP buttons (LEFT, RIGHT, UP, DOWN) or the cursor controls (Arrow keys) to aim better and click LOCK or 'l'. This will now make released ordnance hit more accurate. There is also keys to ZOOM and switch from narrow to wide field of view.
+See [[TGP]]
