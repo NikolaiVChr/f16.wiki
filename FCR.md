@@ -33,7 +33,7 @@ Where the cursor is, the pattern covers from -8000ft to 17000ft. That's indicate
 
 The mode is TWS (track while scan), which can show headings of multiple targets at once. That mode require 2 scans per target to get the heading. And has max of 80nm.
 
-<img src="https://user-images.githubusercontent.com/3764194/146894725-bd08181d-e877-4cd8-96ef-d9003931432a.png" width="700">
+<img src="https://user-images.githubusercontent.com/3764194/146894725-bd08181d-e877-4cd8-96ef-d9003931432a.png" width="500">
 
 In the above picture notice the 2 `T` one at bottom and one at left side. Those represent the radar disc movement, sideways and up/down.
 
@@ -50,7 +50,7 @@ White when the radar hit return comes in, then it fades to black.
 
 On the CNTL page you can set how many history bleps of that kind it should show (the `TGT HIS` option)
 
-<img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="400">
+<img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="300">
 
 ## STT and FTT modes
 Single Target Track and Fixed Target Track.
@@ -74,14 +74,14 @@ Range while Search is used for finding targets. Its the default submode in CRM m
 
 Once you lock something up with `l` you will enter RWS-SAM submode.
 #### SAM - Situation Awareness Mode
-<img src="https://user-images.githubusercontent.com/3764194/146895402-b7234ea6-05dd-431d-8f71-1f3da3eb56d2.png" width="700">
+<img src="https://user-images.githubusercontent.com/3764194/146895402-b7234ea6-05dd-431d-8f71-1f3da3eb56d2.png" width="500">
 
 This mode you enter from RWS when locking something up (once). Its called RWS-SAM. It will show your lock but also search targets around it. Note that it will still only say RWS, not RWS-SAM, you have recognize that its in SAM mode by the fact that a target is circled.
 
 If you lock the lock up once more you get into STT mode, where the radar will super focus only on the target. (AIM-7 needs that). (AIM-120 just need the SAM lock)
 ### TWS
 TWS mode, the one with circle around is the target that the missile will go after:
-<img src="https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png" width="700">
+<img src="https://user-images.githubusercontent.com/3764194/146895444-fc324f2f-8a52-46ae-82bd-84e228c3b2d6.png" width="500">
 
 
 It can track up to 10 like that.
@@ -135,7 +135,7 @@ Otherwise click key `y` to cycle between the tracks.
 **What is difference between the SAM sub-modes and TWS?**
 
 They are very similar, they both keep track of a designated target while scanning an area left, right up and down around it.
-What mainly differs is that TWS can show ground track of more than 1. Groundtrack is when you get a triangle with a velocity vector instead of just a grey-scale blep. In TWS mode once a target has been scanned twice within a certain time, the ground-track will be available.
+What mainly differs is that TWS can show ground track of more than 1. Ground-track is when you get a triangle with a velocity vector instead of just a grey-scale blep. In TWS mode once a target has been scanned twice within a certain time, the ground-track will be available.
 
 **In RWS-SAM or LRS-SAM modes I cannot change AZ**
 
@@ -145,7 +145,7 @@ Nope, that mode auto sets the AZ depending on range.
 
 That will happen when it gets closer than 3 nm.
 
-**Which CRM can see a target furthest out?**
+**Which CRM mode can see a target furthest out?**
 1 - VSR
 2 - LRS
 3 - RWS
@@ -154,12 +154,12 @@ That will happen when it gets closer than 3 nm.
 **Which ACM mode should I use?**
 
 If your in dogfight in same turning circle as your opponent and you wingman is not on same circle, use ACM 60, that will lock up anything it find in a narrow band from your HUD up the the max gimbal limit of your radar. Else use ACM 20 in the dogfight, that will lock up basically anything it finds near/in your HUD.
-If you want to be careful to lock up the correct bandit use ACM BORE.
+If you want to be careful to lock up the correct bandit or want to use [[HMCS]] use ACM BORE.
 *That's my personal opinion, use what you find works for you*
 
 **What does A2 mean?**
 
-That is only available in TWS, it means 25 degs.
+That is only available in TWS, it means +/-25 degs.
 
 **Why does my radar tilt knob setting not take effect?**
 
@@ -169,7 +169,7 @@ In ACM modes the coverage is fixed to the aircraft axes, so can also not be chan
 **In the SAM modes, what happens if I move the radar AZ coverage away from the designated target?**
 
 They are special in that regard, they will try to slip over and scan the designation every time a regular scan pattern finishes. That way an attempt is made to not lose the target even though its outside the regular scan area.
-This can not be done in TWS.
+This can not be done in TWS, the radar coverage not follow cursor if it means it goes away from the designation.
 
 **I designated a target in TWS, why can I not switch to A6 or B4?**
 
