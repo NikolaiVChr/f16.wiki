@@ -1,6 +1,9 @@
 ## AIMING THE CANNON
-Once you have selected cannon and master-arm switch is ON, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
+### EEGS
+Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to EEGS, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
 The sides of the funnel is computed for a 35 ft wingspan, so if you are aiming at a larger or smaller aircraft you need to compensate for that. The 35 ft wingspan can be changed on the MAN page in the [[DED]].
+### STRF
+Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to STRF, fly near ground to get a pipper aim on the HUD, for prediction of where your rounds will hit.
 
 ## RELEASING ORDNANCE
 First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Thirdly select the arm (use 'w' key or click buttons 'A-A' or 'A-G' under the [[HUD]]). Fourthly make sure a target is designated, unless you want to use unguided bombs in CCIP mode, then a target is not needed.
