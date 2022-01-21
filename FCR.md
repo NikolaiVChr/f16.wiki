@@ -47,7 +47,7 @@ Click on the submode to switch submode.
 ## Notching
 You can hide in ground clutter if you fly perpendicular to the F16 with some luck.
 
-## BLEPS
+## Bleps
 White when the radar hit return comes in, then it fades to black.
 
 On the CNTL page you can set how many history bleps of that kind it should show.
