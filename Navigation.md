@@ -15,4 +15,4 @@ DED has a STPT page where you can view the coordinates of each steerpoint in the
 
 It also has CRUS page that will show how much fuel you will have left when reaching destination.
 ## HSI and EHSI
-See [[Various Controls]].
+See [[Various Controls#HSI]].
