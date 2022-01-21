@@ -10,6 +10,8 @@ Concepts you should become familiar with:
 
 [[FCR]]
 
+[[TGP]]
+
 [[Dogfight Mode]]
 
 [[Training Scenario]]
