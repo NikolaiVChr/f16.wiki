@@ -4,6 +4,8 @@ Concepts you should become familiar with:
 
 [[Weapons]]
 
+[[HUD]]
+
 [[MFD]]
 
 [[FCR]]
