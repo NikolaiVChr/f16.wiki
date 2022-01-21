@@ -15,11 +15,9 @@ Thats the **D** on the picture
 
 But you are flying low and want to scan higher
 
-The the antennae knob (key `i` and `I`) can lift the entire 4 bar scan pattern up
+Then the antennae knob (key `i` and `I`) can lift the entire 4 bar scan pattern up
 
 The pattern is normally centered on the horizon, even if you pitch up (to certain degree)
-
-The old radar would scan instantly the entire 60 deg up/down coverage.
 
 But unless the target you want to scan is very close, most of the time you don't even need 4 bars or full azimuth sideways coverage of +/- 60 degs.
 2 bars with 30 degs sideways coverage is often enough.
@@ -31,16 +29,16 @@ So 4 bars will scan double as much (vertically) than 2 bars. But 2 bars scans fa
 So in the picture below, I have set it to A2 (which is 20+ deg to each side of the cursor).
 3B which is 3 bars.
 
-Where the cursor is, the coverage is -8000ft to 17000ft. That's indicated right of the cursor.
+Where the cursor is, the pattern covers from -8000ft to 17000ft. That's indicated right of the cursor.
 
-The mode is TWS (track while scan), which can show headings of multiple targets at once. But that mode require 2 scans per target to get the heading. And has max of 80nm.
+The mode is TWS (track while scan), which can show headings of multiple targets at once. That mode require 2 scans per target to get the heading. And has max of 80nm.
 
 <img src="https://user-images.githubusercontent.com/3764194/146894725-bd08181d-e877-4cd8-96ef-d9003931432a.png" width="700">
 
 In the above picture notice the 2 `T` one at bottom and one at left side. Those represent the radar disc movement, sideways and up/down.
 
 ## Switching Modes
-Click button next to main mode to switch master mode.
+Click button above main mode to switch master mode.
 
 Click on the submode to switch submode.
 
@@ -50,7 +48,7 @@ You can hide in ground clutter if you fly perpendicular to the F16 with some luc
 ## Bleps
 White when the radar hit return comes in, then it fades to black.
 
-On the CNTL page you can set how many history bleps of that kind it should show.
+On the CNTL page you can set how many history bleps of that kind it should show (the `TGT HIS` option)
 
 <img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="400">
 
@@ -68,7 +66,7 @@ CRM is the Air to Air modes.
 Contacts is shown as B-scope radar display: Horizontal is relative bearing to targets, vertical is distance.
 - Ax: How much azimuth the radar shall cover, A6 is max (60 degs to each side).
 - xB: How much vertically the radar shall cover, 4B is max (around 15 degs).
-A small plus sign when something is lock is the point to aim for if you want to intercept the locked target.
+A small plus sign when something is locked is the point to aim for if you want to intercept the locked target.
 
 It has some submodes:
 ### RWS
