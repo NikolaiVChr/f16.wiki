@@ -16,6 +16,6 @@ You can use the HMCS to direct where the radar should look, by being in ACM-BORE
 
 ## Slaving AIM-9L and AIM-9M
 
-To enable this set the radar to standby (key `r`), select a sidewinder. Master-arm ON or SIM.
+To enable this (optionally set the radar to standby with key `r`) select a sidewinder. Master-arm ON or SIM.
 
 ![hmcs](images/hmcs-2.png)
