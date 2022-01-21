@@ -47,6 +47,12 @@ On the CNTL page you can set how many history bleps of that kind it should show 
 
 <img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="300">
 
+## IFF
+Identification Friend or Foe system can show on the FCR how contacts identify.
+Click `IFF` button on left eyebrow panel, and look at FCR page where bleps will be replaced by squares and circles to indicate IFF
+- Yellow: Not identified as friendly
+- Green: Friendly
+Your M4 IFF code can be entered in the [[Preplanning Dialog]], make sure all friendlies use the same code.
 ## Chaff
 You can sometimes see chaff on the radar. It will produce bleps often seen as a trail after the releasing aircraft blep.
 To designate the aircraft using chaff, just lock up the blep at the head of the chaff trail.
