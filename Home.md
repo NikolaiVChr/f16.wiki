@@ -6,6 +6,8 @@ Welcome to the Flightgear F-16 wiki!
 
 [[FLIR in HUD|FLIR]]
 
+[[Dogfight Mode]]
+
 [[Radar ACM Modes]]
 
 [[Radar GM Mode|Radar: GM Mode]]
