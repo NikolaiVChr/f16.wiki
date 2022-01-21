@@ -1,4 +1,4 @@
-# Helmet Mounted Cueing SYstem
+# Helmet Mounted Cueing System
 
 This is basically a HUD on the helmet visor.
 
