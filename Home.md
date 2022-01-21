@@ -2,4 +2,6 @@ Welcome to the Flightgear F-16 wiki!
 
 [[Install guide|Installation instructions]]
 
+[[Variants and their liveries|Variants and their liveries]]
+
 [[Radar GM Mode|Radar: GM Mode]]
