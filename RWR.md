@@ -11,7 +11,7 @@ It works by sorting the threats to you.
 
 For something to show up in the RWR at all these conditions must be met:
 - Be a threat.
-- Be picked up by your radar, OR having an active radar pointed your way, OR having transponder on and not be too far away.
+- Having an active radar pointed your way, or having transponder enabled and not be too far away.
 
 Notice that the RWR can sometimes pick up threats much further away than your radar is capable off.
 
