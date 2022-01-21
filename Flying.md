@@ -8,7 +8,7 @@ Do not roll faster than 225 kt groundspeed for the main landing gear tires, or 2
 Do not operate below 200 kt with cat III stores, unless for landing or take-off.
 
 ## NIGHTTIME FLYING
-There is flood and instrument lights that can be turned up. Furthermore with ALS graphics setting and higher shader setting there is also landing and taxi light.
+There is flood and instrument lights that can be turned up. Furthermore with ALS graphics setting and higher shader setting there is also landing and taxi light. There is also [[FLIR]] in the HUD.
 
 ## FLYING IN MP
 Firstly be sure to use "Visible to 2017+", else others will not see everything working okay when they see your aircraft. For doing [[combat|Combat]] enable "Damage over MP". Use it only against opponents that have agreed to be fighting you. With this option enabled you can take and deal damage to other aircraft that also has it enabled. It can only be enabled with wheels on ground.
