@@ -10,6 +10,8 @@ For the blocks that support HMCS there is a SYMBOLOGY-INT knob below the EWS pan
 
 You will not see it when you look at HUD or down into cockpit.
 
+![hmcs](images/hmcs-3.png)
+
 ## Slaving radar
 
 You can use the HMCS to direct where the radar should look, by being in ACM-BORE mode in the [[FCR]].
