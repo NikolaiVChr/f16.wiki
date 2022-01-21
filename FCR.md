@@ -72,9 +72,9 @@ Range while Search is used for finding targets. Its the default submode in CRM m
 
 Once you lock something up with `l` you will enter RWS-SAM submode.
 #### SAM - Situation Awareness Mode
-<img src="https://user-images.githubusercontent.com/3764194/146895402-b7234ea6-05dd-431d-8f71-1f3da3eb56d2.png" width="500">
-
 This mode you enter from RWS when locking something up (once). Its called RWS-SAM. It will show your lock but also search targets around it. Note that it will still only say RWS, not RWS-SAM, you have recognize that its in SAM mode by the fact that a target is circled.
+
+<img src="https://user-images.githubusercontent.com/3764194/146895402-b7234ea6-05dd-431d-8f71-1f3da3eb56d2.png" width="500">
 
 If you lock the lock up once more you get into STT mode, where the radar will super focus only on the target. (AIM-7 needs that). (AIM-120 just need the SAM lock)
 ### TWS
