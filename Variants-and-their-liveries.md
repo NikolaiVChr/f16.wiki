@@ -18,14 +18,14 @@
                               Uses custom FBW, which can be switched off, made for FG and aero data.
                               It is a simplified version of the other versions.
 ```
-The engines vary not only in thrust, but also in fuel consumption. Furthermore they differ in empty
+The engines vary not only in thrust, but also in [[fuel|Fuel]] consumption. Furthermore they differ in empty
 weight.
 
-Different Blocks have different sets of cockpit panels, MFDs and HSI/EHSI, alongside other
+Different Blocks have different sets of cockpit panels, [[MFD]]s and HSI/EHSI, alongside other
 changes. There is also small changes in tail for different variants with and without braking chute.
 
 ## Displays
-Block 40 and 42 will have a different HUD called WAR HUD. Besides from looking different it supports [[FLIR]].
+Block 40 and 42 will have a different [[HUD]] called WAR HUD. Besides from looking different it supports [[FLIR]].
 
 The MFDs (the two square displays) is monochrome green in block YF, 10 and 30.
 
