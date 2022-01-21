@@ -52,6 +52,7 @@ Identification Friend or Foe system can show on the FCR how contacts identify.
 Click `IFF` button on left eyebrow panel, and look at FCR page where bleps will be replaced by squares and circles to indicate IFF
 - Yellow: Not identified as friendly
 - Green: Friendly
+
 Your M4 IFF code can be entered in the [[Preplanning Dialog]], make sure all friendlies use the same code.
 ## Chaff
 You can sometimes see chaff on the radar. It will produce bleps often seen as a trail after the releasing aircraft blep.
