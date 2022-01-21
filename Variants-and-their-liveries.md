@@ -25,7 +25,7 @@ Different Blocks have different sets of cockpit panels, MFDs and HSI/EHSI, along
 changes. There is also small changes in tail for different variants with and without braking chute.
 
 ## Displays
-Block 40 and 42 will have a different HUD called WAR HUD. Besides from looking different it supports FLIR.
+Block 40 and 42 will have a different HUD called WAR HUD. Besides from looking different it supports [[FLIR]].
 
 The MFDs (the two square displays) is monochrome green in block YF, 10 and 30.
 
