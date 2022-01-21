@@ -2,7 +2,7 @@
 Using the FCR cursor to lock up an hostile while you are in turnfight can be next to impossible. So you can press 'd' to toggle dogfight mode.
 
 ## THIS WILL HAPPEN WHEN ENTERING DOGFIGHT MODE
-- Radar will be set to standby, and have to be enabled if desired by using the 'r' key.
+- Radar will be set to standby if you didn't have any target designated, and have to be enabled if desired by using the 'r' key.
 - Radar will be force limited to 10 NM range and 20x30 degs field for locking ([[CRM Mode|Radar CRM Mode]], ACM20 sub-mode). It can still track up to 120 degs. You can select one of the other [[Radar ACM modes]] if you prefer.
 - Radar will autolock anything it sees. You can use key 'CTRL-y' to de-select target if you lock up the wrong target.
 - HUD will be decluttered and orange peel arc will become visible.
