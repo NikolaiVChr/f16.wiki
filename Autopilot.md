@@ -1,7 +1,7 @@
 # AUTOPILOT
 Notice that even when A/P is enabled you can control the airplane with the stick. When you let go of stick A/P will recalculate from current situation.
 
-## The controls:
+## The controls
 - A/P (on select blocks only)
   - ON: Enable
   - OFF: Disable
