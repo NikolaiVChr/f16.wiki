@@ -25,18 +25,20 @@ First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Th
   - GPS lock: Release at or above FL420 with speed at or above M1.6 (70 NM and closer).
   - [[TGP]] lock (TOO): Release at or above FL340 with speed at or above M1.3 (34 NM and closer).
 
-### A/A missiles
+## A/A missiles
 These are AIM-7 (Fox 1), AIM-120 (Fox 3) and AIM-9 (Fox 2).
 
+The trigger can be held for 2 seconds to fire AIM-9 or AIM-120 without a lock in MADDOG mode, where it will lock onto anyone it sees in its flightpath.
+
+When a target is in or nearly in maximum range a DLZ indicator will show up on the [[FCR]] and [[HUD]]. The number with the `>` symbol is the closing rate in kt. The triangle is the maximum range. The DLZ is below that divided into zones. From the triangle down to the first horizontal line is the zone is there is almost no chance the missile will hit. From that line and down to the rectangle you have a chance especially if the target do not evade. The rectangle is the zone where even if target evades there is a good chance it can hit. Below the rectangle is the minimum zone, where the target is too close for the weapon. In the [[HUD|HUD#AIM-120]] wiki page you can see an example.
+### AIM-7
 The Fox 1 AIM-7 require you to keep the target locked (STT) during its entire flight.
-
-For the Fox 3 AIM-120 the same goes except for the last 10 NM, where it goes into fire'n'forget mode.
-
+### AIM-9
 AIM-9 is fire and forget its whole flight. It can also be launched visually in BORE mode when radar is off. Just place the target within the big cross on the HUD and it will get an IR lock or look at the target with [[HMCS]].
 
 AIM-9 has greater range if it is cooled, that can be done on the [[MFD]] WPN page. Coolant fluid don't last for longer than 30 mins though, so do this some minutes before you expect a "Within Visual Range" fight.
 
-The trigger can be held for 2 seconds to fire AIM-9 or AIM-120 without a lock in MADDOG mode, where it will lock onto anyone it sees in its flightpath.
+On the WPN page, SPOT can be toggled to SCAN. It will then perform a circular SEAM scan around where its seekerhead is directed to look until its uncaged. Uncaging is normally automatic when it gets a solid track on the target, but it can be switched to manual by toggling TD to BP. Note that SEAM Scan will reduce the seekerheads range.
 
 ## TARGETING POD
 See [[TGP]]
