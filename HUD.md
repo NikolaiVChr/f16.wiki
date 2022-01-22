@@ -77,3 +77,22 @@ At top it is seen the magnetic heading is 145. The upper-left `*` means the HUD 
 
 On left side the speed tape shows 4, that means 4 kt of wind since we are still. Upper left shown 1.0 G currently and mid-left 0.00 Mach and 1.0 G force maximum pulled. BRAKES tells us the parking brakes are on.
 ![Ready for takeoff](images/hud-1.png)
+### Nose down
+The big X and FLYUP text means we are about to hit the ground. The orange peel is showing, meaning we are in [[dogfight (DGFT)|Dogfight Mode]] mode. NO RAD means our radar is in standby mode. On the right isde the empty rectangle means the CARA radar altimeter cannot measure our altitude due to our attitude. Our mach speed is 0.17 and current G is 0.3. The little C next to the speed scale means its calibrated airspeed its currently showing (default setting).
+![Nose down](images/hud-2.png)
+### Steerpoint active
+This time the rectangle has a number in it and `AR`, this means the CARA system, gives us a radar altitude of 11900 ft. There is also a small symbol in upper right side, that is the great circle steering cue, often shortened to the tadpole. It shows the direction to current steerpoint and follows the FPM up and down in the HUD. The FPM is located approx 3 degrees below the bore-cross, that is estimated by looking at the pitch ladder, so this means we are flying with 3 degs angle of attack (AoA or alpha).
+
+On right lower side we see B 34.9, thats the slant (direct through the air, ignoring earth curvature) distance to the steerpoint in NM. 0.04 means we will be there in 4 minutes if we fly straight towards it at current speed. 34>1 means 34 NM to steerpoint number 1 (along the earths curvature). BRAKES means the parking brakes has been activated while in air, not so well done.
+![Nose down](images/hud-3.png)
+### EEGS
+Here we have activated master-arm and cannon is selected. The funnel is called EEGS, read more about that in [[Weapons]]. Notice there is an `R` next to altitude tape, that denotes that I have set it to show radar altitude instead of barometric. At the bottom the data from the [[DED]] panel is showing, as I have set it to show on the HUD.
+![Nose down](images/hud-4.png)
+### CCIP
+Here CCIP bombing aim is showing, when I release the bomb(s) they will hit where the round pipper is on the surface. Look at speed tape, is has a little `G` which means its in groundspeed. The ground collision X is forming too, so its soon time to pull up. DED data is still showing but on a different page. 
+![Nose down](images/hud-5.png)
+### ASEC
+The big circle is called ASEC, its shown when AIM-120 or AIM-7 is armed. There is a little arrow on it, that the targets aspect, its about 10 o'clock on the ASEC meaning he is flying towards our 4 o'clock. The square is the radar designation on the target. The diamond with the spikes is where the missiles seeker head is looking. The `Air Shuttle..` is the callsign of the target, only shown when master arm is in SIM or ARM. 2 AMM means 2 advanced medium range missiles is selected (2 AIM-120).
+
+Just left of the altitude tape there a Dynamic Launch Zone indicator (DLZ) that guides you to when to shoot, read more about that in [[Weapons]].
+![Nose down](images/hud-6.png)
