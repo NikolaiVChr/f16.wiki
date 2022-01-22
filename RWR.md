@@ -2,6 +2,8 @@
 ## The display
 The round display above left MFD display is a Radar Warning Receiver.
 
+![RWR Display](images/rwr-1.png)
+
 It works by sorting the threats to you.
 - Close to center : high threat
 - Close to edge : threat
@@ -15,6 +17,10 @@ For something to show up in the RWR at all these conditions must be met:
 - Having an active radar pointed your way, or having transponder enabled and not be too far away.
 
 Notice that the RWR can sometimes pick up threats much further away than your radar is capable off.
+
+It will also show detected radar missiles homing in on you.
+
+![RWR Incoming Fox 3](images/rwr-2.png)
 
 ## Audio
 - If someone is locking you up ([[STT|FCR]] or similar), you will also hear a buzz sound constantly, until you no longer are locked up, also if a friendly locks you up. This buzz can vary depending on for example which kind of SAM is locking you up. It's normal procedure if you think a wingman has locked you up, to call out 'Buddy spike' over the comms. If he say he has not, then you know it's perhaps a hostile lock. AIM-9 IR locks with radar off will not give you any warning before launch.
