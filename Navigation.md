@@ -14,5 +14,9 @@ The [[HSD|MFD]] will show the route and each steerpoint.
 [[DED]] has a STPT page where you can view the coordinates of each steerpoint in the route.
 
 It also has CRUS page that will show how much fuel you will have left when reaching destination.
+### ICP
+- ICP Rocker switch (located on ICP panel below HUD in lower-left side)
+  - Up: Next steerpoint
+  - Down: Previous steerpoint
 ## HSI and EHSI
 See [[Various Controls#HSI]].
