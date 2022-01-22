@@ -31,7 +31,7 @@ This is mainly used for standoff [[weapons]], but can also be used by GPS weapon
 
 See `Menu->F16->Program Target` in the sim.
 ## HSD Threat circles
-These can be programmed in the [[Preplannning Dialog]], or the DED STPT pages #300 to #305. Or you can copy another point in their STPT address.
+These can be programmed in the [[Preplanning Dialog]], or the DED STPT pages #300 to #305. Or you can copy another point in their STPT address.
 
 They are shown on the HSD, typically used to warn pilot of ground based danger, like SAMs or AAA.
 ## Bulls-eye
