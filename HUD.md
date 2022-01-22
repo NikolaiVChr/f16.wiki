@@ -115,4 +115,6 @@ The `T` next to the speed tape means its showing in true airspeed. The little cr
 ### CCRP
 The vertical line in the middle is the CCRP bomb fall line. There is two small horizontal lines on it, when its nearly time to release the weapons the upper line will fall down and almost touch the bottom line, that when we release. GB12 means GBU-12 bombs. Read more in [[Weapons]].
 
+000.03 means 3 second till optimal release time.
+
 ![CCRP](images/hud-9.png)
