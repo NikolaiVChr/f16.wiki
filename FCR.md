@@ -60,6 +60,10 @@ To designate the aircraft using chaff, just lock up the blep at the head of the 
 
 ![chaff bleps](images/chaff-1.png)
 
+## Ground-track and intercept point
+When you have disgnated something and it shows ground-track (heading of target) then you might get a little `+` also. Thats where you should aim for if you want to intercept the contact. If your speed is too slow to intercept it will not show, also it might be outside the scope, then you also not see it.
+
+![intercept point](images/fcr-1.png)
 ## STT and FTT modes
 Single Target Track and Fixed Target Track.
 
