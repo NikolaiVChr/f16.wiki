@@ -15,6 +15,8 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 - Direction and distance to you from bullseye.
 
 ## Text Right side:
+*this section need to be updated*
+
 - AR XXXXX is the CARA radar altimeter altitude above ground.
 - CARA ALOW.
 - B XX.X is slant range to steerpoint. Callsign if masterarm.
