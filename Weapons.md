@@ -30,7 +30,7 @@ These are AIM-7 (Fox 1), AIM-120 (Fox 3) and AIM-9 (Fox 2).
 
 The trigger can be held for 2 seconds to fire AIM-9 or AIM-120 without a lock in MADDOG mode, where it will lock onto anyone it sees in its flightpath.
 
-When a target is in or nearly in maximum range a DLZ indicator will show up on the [[FCR]] and [[HUD]]. The number with the `>` symbol is the closing rate in kt. The triangle is the maximum range. The DLZ is below that divided into zones. From the triangle down to the first horizontal line is the zone is there is almost no chance the missile will hit. From that line and down to the rectangle you have a chance especially if the target do not evade. The rectangle is the zone where even if target evades there is a good chance it can hit. Below the rectangle is the minimum zone, where the target is too close for the weapon. In the [[HUD|HUD#AIM-120]] wiki page you can see an example.
+When a target is in or nearly in maximum range a DLZ indicator will show up on the [[FCR]] and [[HUD]]. The number with the `>` symbol is the closing rate in kt. The triangle is the maximum range. The DLZ is below that divided into zones. From the triangle down to the first horizontal line is the zone is there is almost no chance the missile will hit. From that line and down to the rectangle you have a chance especially if the target do not evade. The rectangle is the zone where even if target evades there is a good chance it can hit. Below the rectangle is the minimum zone, where the target is too close for the weapon. [[Example DLZ image|HUD#ASEC]].
 ### AIM-7
 The Fox 1 AIM-7 require you to keep the target locked (STT) during its entire flight.
 ### AIM-9
