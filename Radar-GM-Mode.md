@@ -9,7 +9,7 @@ Know that it will scan about 2.25 degrees above and below the tilt you select, a
 
 The cursor has two settings in ground radar modes. AUTO and MAN. AUTO will automatically change range when you move it to top of display and again if moved into the lower 40% of the display. MAN will not cause cursor to change range.
 
-GAIN switch on the MFD mount can be used to adjust how terrain is color mapped onto the display.
+GAIN rocker switch on the MFD mount can be used to adjust how terrain is color mapped onto the display. The setting will show in the display in upper-left corner (gain gauge).
 
 When you look at the radar picture you can see various features. High radar returns will be brighter and low returns will be darker.
 Also higher terrain elevation tend to be brighter. Here you can see some rough idea of how much return you get from ground:
