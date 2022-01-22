@@ -25,7 +25,7 @@ See [[Navigation]] for more info.
 ## HSD Lines
 They are shown on the [[MFD]] HSD page. Lines 1 is full drawn and Lines 2 is segmented.
 
-Use [[Preplannning Dialog]] to load them in.
+Use [[Preplanning Dialog]] to load them in.
 ## Weapon GPS coordinates
 This is mainly used for standoff [[weapons]], but can also be used by GPS weapons such as GBU-31.
 
