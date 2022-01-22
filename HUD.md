@@ -22,10 +22,10 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 - 023>2 means 23 NM to next steerpoint number 2. F034.2 if masterarm on, means 34.2 NM in slant range to target.
 - Type of target if masterarm on.
 
-## ext Center:
+## Text Center:
 - LIMIT if Vne exceeded. Be careful, exceeding Vne has high chance of damaging the aircraft.
 - NO RAD if the aircraft radar is off.
-- FLY UP if collision with terrain is emminent.
+- FLY UP if collision with terrain is eminent.
 - FUEL if bingo. This can be clicked away using WARN RESET switch located on the ICP (center control panel with the number buttons on it).
 - WARN if a serious flight control issue is detected. This can be clicked away using WARN RESET switch located on the ICP (center control panel with the number buttons on it).
 
@@ -43,3 +43,31 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 
 ## FLIR in HUD
 [[FLIR in HUD|FLIR]]
+
+## Controls that effect HUD
+These are located on left cockpit panel except DRIFT C/O which is on the ICP panel (below the HUD).
+### HUD VELOCITY
+Can switch the HUD scale to show true or ground speed.
+
+### HUD SCALES
+Can switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
+
+### HUD FPM
+Can switch off the ATTitude lines and/or the Flight Path Marker.
+
+### HUD ALT
+- RDR sets the altimeter scale to CARA whenever that is available.
+- BARO sets the altimeter scale to barometric.
+- AUTO sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
+
+### HUD DED
+Will show the [[DED]] display content onto the HUD.
+
+### HUD PFL
+Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
+
+### DRIFT C/O
+Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
+
+## Examples
+![Ready for takeoff](images/hud-1.png)
