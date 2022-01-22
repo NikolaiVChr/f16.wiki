@@ -34,7 +34,7 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
   
 ## Localizer in HUD
 - HSI: To enable localizer in HUD turn the mode knob on centerpanel left of the HSI.
-- EHSI: To enable localizer in HUD click the 'M' knob on centerpanel EHSI.
+- EHSI: To enable localizer in HUD click the 'M' knob on centerpanel [[EHSI|Various Controls#EHSI]].
 - It can show both glidepath and ILS, with vertical and horizontal lines.
 - If a line is centered on the FPM and segmented it means it's invalid.
 - If a line is not centered but segmented it means it's valid but out of range.
