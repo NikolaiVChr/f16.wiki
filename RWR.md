@@ -16,6 +16,13 @@ For something to show up in the RWR at all these conditions must be met:
 - Be a threat.
 - Having an active radar pointed your way, or having transponder enabled and not be too far away.
 
+Numbering scheme is usually it uses the aircraft designation numbers. For example:
+- F-15 will be shown as 15.
+- Mig-29 will be shown as 29
+- SA-2 will be shown as 2
+- Patriot is shown as P
+- etc etc
+
 Notice that the RWR can sometimes pick up threats much further away than your radar is capable off.
 
 It will also show detected radar missiles homing in on you.
