@@ -1,7 +1,9 @@
 # Radar
 ## Ground Mapping Mode
 
-First thing to know is where to point your radar antennae. If you do not tilt it (tilt = 0) and you have a steerpoint selected, then it will focus on that steerpoint. If you tilt it, you might not see anything on the display, or the display appears frozen, this is most likely because you need to increase or decrease the range.
+First thing to know is where to point your radar antennae. If you do not tilt it (tilt = 0) and you have a steerpoint selected, then it will focus on that steerpoint. If you tilt it, you might not see anything on the display, or the display appears frozen, this is most likely because you need to increase or decrease the range, or the tilt is so high that there is no terrain.
+
+![tilting down to look at steerpoint](images/fcr-2.png)
 
 Know that it will scan about 2.25 degrees above and below the tilt you select, and the tilt is in relation to the horizon.
 
