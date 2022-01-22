@@ -1,9 +1,6 @@
 ## CONTROLPANELS and CONFIG
 You can find these in the FG F-16 menu. They contain various aircraft and experience settings. Note that not all 3D controls are present in the control panels!
 
-## MISSION PREPLANNING
-This menu item will bring up a dialog where you can load in threat circles for the MFD HSD page, input bullseye position, load lines for HSD (using GPX or flightgear's own route fileformat). You can also load kneeboards. For example kneeboards, look in the f16 folder under Kneeboards.
-
 ## BITCHING BETTY
 That's the nickname of the annunciation voice. :) The control INTERCOM on left panel controls her volume.
 
@@ -12,29 +9,6 @@ Combined Altitude Radar Altimeter Automatic LOw altitude Warning. This is a rada
 
 ## MSL FLOOR
 Mean Sea Level altitude advisory Floor. This is when you want Betty to remind you to switch to/from QNH/standard baro pressure.
-
-## HUD VELOCITY
-Can switch the HUD scale to show true or ground speed.
-
-## HUD SCALES
-Can switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
-
-## HUD FPM
-Can switch off the ATTitude lines and/or the Flight Path Marker.
-
-## HUD ALT
-- RDR sets the altimeter scale to CARA whenever that is available.
-- BARO sets the altimeter scale to barometric.
-- AUTO sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
-
-## HUD DED
-Will show the DED panel content onto the HUD.
-
-## HUD PFL
-Will copy the Pilot Fault List Display onto the HUD.
-
-## DRIFT C/O
-Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
 
 ## BINGO
 The fuel level where the system and Betty will warn that the fuel is low.
@@ -45,9 +19,35 @@ This will jettison all A/G ordnance and other payloads like fuel tanks that is n
 ## ALT FLAPS
 When set to extend this will deploy flaps as if the gear were extended. They will still retract at higher speeds though.
 
-## HSI
+
+## Controls that effect HUD
+### HUD VELOCITY
+Can switch the HUD scale to show true or ground speed.
+
+### HUD SCALES
+Can switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
+
+### HUD FPM
+Can switch off the ATTitude lines and/or the Flight Path Marker.
+
+### HUD ALT
+- RDR sets the altimeter scale to CARA whenever that is available.
+- BARO sets the altimeter scale to barometric.
+- AUTO sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
+
+### HUD DED
+Will show the [[DED]] display content onto the HUD.
+
+### HUD PFL
+Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
+
+### DRIFT C/O
+Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
+
+## Navigation Aids
+### HSI
 The Horizontal Situation Indicator is located at the bottom of the center console in some blocks. Its mode is controlled by the knob on the left. In NAV mode this can be used to navigate steerpoints. In TCN mode to navigate TACAN, and in ILS mode it can be used to fly an ILS approach.
 
-## EHSI
+### EHSI
 The Electronic Horizontal Situation Indicator is located at the bottom of the center console in some blocks. Use the M button to switch modes. This can be used to navigate steerpoints if it is in NAV mode. It can be used to navigate TACAN if it is in TCN mode, and VOR/ADF if in VOR mode. PLS stand for Precision Landing System and in that mode it can use ILS. 
 It stores the CRS between modes, PLS modes have their own and non-PLS modes have their own stored. The CRS knob (radial course) and the HDG knob (captains bars) can be turned faster by holding in Shift. It works mostly as a normal HSI. When the course deviation CDI is invalid it will be a segmented line, and a red bar will appear. If the distance indicator is invalid then a red bar will appear above the NM distance.
