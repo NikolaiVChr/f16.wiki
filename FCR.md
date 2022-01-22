@@ -1,6 +1,6 @@
 # Fire-control Radar
 
-If the display is sensor of interest (SOI) you can move a cursor around to find and lock hostiles. To make a display SOI, use Shift-arrow keys on keyboard. To move the cursor use arrow keys and 'l' or set that in the joystick config dialog.
+If the display is [[sensor of interest (SOI)|MFD#SOI]] you can move a cursor around to find and lock hostiles. To make a display SOI, use Shift-arrow keys on keyboard. To move the cursor use arrow keys and 'l' or set that in the joystick config dialog.
 
 CZ: Cursor zero will reset cursor position.
 
