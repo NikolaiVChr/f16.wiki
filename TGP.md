@@ -12,4 +12,8 @@ Per default its pointed towards next steerpoint. If something is selected on rad
 
 You will notice in the TGP view on the MFD that a radar lock is not very accurate. So after selecting a radar target, use the TGP buttons (LEFT, RIGHT, UP, DOWN) or the cursor controls (Arrow keys) to aim better and click LOCK or 'l'. This will now make released ordnance hit more accurate. There is also keys to ZOOM and switch from narrow to wide field of view.
 
+The WHOT or TV, tells if you have selected thermic or visual spectrum.
+
+The MARK shows when you have locked something. Clicking on that makes a TGP mark at the lock position, read more in [[GPS Points]].
+
 ![intercept point](images/tgp-1.png)
