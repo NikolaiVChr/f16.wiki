@@ -70,4 +70,10 @@ Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
 Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
 
 ## Examples
+### Ready for takeoff
+On left side the thermometer radar altitude scale is shown, it is only shown at low altitudes. It is currently around 0 ft, the `T` symbol at 500 ft is the CARA ALOW setting.
+
+At top it is seen the magnetic heading is 145. The upper-left `*` means the HUD is Sensor of Interest, so you will need to switch SOI to move the radar cursor on the [[MFD]]. The horizon line is on the runway, that means the runway not level, but going upwards from us.
+
+On left side the speed tape shows 4, that means 4 kt of wind since we are still. Upper left shown 1.0 G currently and mid-left 0.00 Mach and 1.0 G force maximum pulled. BRAKES tells us the parking brakes are on.
 ![Ready for takeoff](images/hud-1.png)
