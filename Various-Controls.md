@@ -19,31 +19,6 @@ This will jettison all A/G ordnance and other payloads like fuel tanks that is n
 ## ALT FLAPS
 When set to extend this will deploy flaps as if the gear were extended. They will still retract at higher speeds though.
 
-
-## Controls that effect HUD
-### HUD VELOCITY
-Can switch the HUD scale to show true or ground speed.
-
-### HUD SCALES
-Can switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
-
-### HUD FPM
-Can switch off the ATTitude lines and/or the Flight Path Marker.
-
-### HUD ALT
-- RDR sets the altimeter scale to CARA whenever that is available.
-- BARO sets the altimeter scale to barometric.
-- AUTO sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
-
-### HUD DED
-Will show the [[DED]] display content onto the HUD.
-
-### HUD PFL
-Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
-
-### DRIFT C/O
-Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
-
 ## Navigation Aids
 ### HSI
 The Horizontal Situation Indicator is located at the bottom of the center console in some blocks. Its mode is controlled by the knob on the left. In NAV mode this can be used to navigate steerpoints. In TCN mode to navigate TACAN, and in ILS mode it can be used to fly an ILS approach.
