@@ -3,7 +3,7 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 
 ## Text upper left side:
 - Current G force.
-- `*` symbol, meaning the HUD is sensor of interest (SOI).
+- `*` symbol, meaning the HUD is sensor of interest ([[SOI|MFD#SOI]]).
 
 ## Text left side:
 - 'NAV' or 'ARM' depending on masterarm. But 'BRAKES' if parking brakes are on, and 'F 20 G' if
