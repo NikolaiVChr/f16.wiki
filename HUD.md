@@ -15,14 +15,12 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 - Direction and distance to you from bullseye.
 
 ## Text Right side:
-*this section need to be updated*
-
 - AR XXXXX is the CARA radar altimeter altitude above ground.
-- CARA ALOW.
-- B XX.X is slant range to steerpoint. Callsign if masterarm.
-- ETA to next steerpoint. TA XX if masterarm on, XX stand for 1000s ft of target altitude.
-- 023>2 means 23 NM to next steerpoint number 2. F034.2 if masterarm on, means 34.2 NM in slant range to target.
-- Type of target if masterarm on.
+- CARA ALOW. TA XX if masterarm on, XX stand for 1000s ft of target altitude, if TA is there ALOW will be moved to above the altitude tape.
+- B XX.X is slant range to steerpoint. F034.2 if masterarm on means 34.2 NM in slant range to designated target.
+- When there is 3 digits like 000:05 it means 0 minutes and 5 seconds to either optimal release of weapon or till weapon impact. When 2 digits like 02:08 its ETA hr:min to next steerpoint.
+- 023>2 means 23 NM to next steerpoint number 2. 
+- Callsign and type of target if master-arm on.
 
 ## Text Center:
 - LIMIT if Vne exceeded. Be careful, exceeding Vne has high chance of damaging the aircraft.
