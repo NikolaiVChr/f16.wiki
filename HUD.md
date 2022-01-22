@@ -86,13 +86,19 @@ This time the rectangle has a number in it and `AR`, this means the CARA system,
 On right lower side we see B 34.9, thats the slant (direct through the air, ignoring earth curvature) distance to the steerpoint in NM. 0.04 means we will be there in 4 minutes if we fly straight towards it at current speed. 34>1 means 34 NM to steerpoint number 1 (along the earths curvature). BRAKES means the parking brakes has been activated while in air, not so well done.
 ![Nose down](images/hud-3.png)
 ### EEGS
-Here we have activated master-arm and cannon is selected. The funnel is called EEGS, read more about that in [[Weapons]]. Notice there is an `R` next to altitude tape, that denotes that I have set it to show radar altitude instead of barometric. At the bottom the data from the [[DED]] panel is showing, as I have set it to show on the HUD.
+Here we have activated master-arm and cannon is selected. The funnel is called EEGS, read more about that in [[Weapons]]. Notice there is an `R` next to altitude tape, that denotes that I have set it to show radar altitude instead of barometric. At the bottom the data from the [[DED]] panel is showing, as I have set it to show on the HUD. 510 means 510 rounds left on cannon.
 ![Nose down](images/hud-4.png)
 ### CCIP
-Here CCIP bombing aim is showing, when I release the bomb(s) they will hit where the round pipper is on the surface. Look at speed tape, is has a little `G` which means its in groundspeed. The ground collision X is forming too, so its soon time to pull up. DED data is still showing but on a different page. 
+Here CCIP bombing aim is showing, when I release the bomb(s) they will hit where the round pipper is on the surface. Look at speed tape, is has a little `G` which means its in groundspeed. The ground collision X is forming too, so its soon time to pull up. DED data is still showing but on a different page. 2 B82 means 2 MK-84 bombs is selected.
 ![Nose down](images/hud-5.png)
 ### ASEC
 The big circle is called ASEC, its shown when AIM-120 or AIM-7 is armed. There is a little arrow on it, that the targets aspect, its about 10 o'clock on the ASEC meaning he is flying towards our 4 o'clock. The square is the radar designation on the target. The diamond with the spikes is where the missiles seeker head is looking. The `Air Shuttle..` is the callsign of the target, only shown when master arm is in SIM or ARM. 2 AMM means 2 advanced medium range missiles is selected (2 AIM-120).
 
 Just left of the altitude tape there a Dynamic Launch Zone indicator (DLZ) that guides you to when to shoot, read more about that in [[Weapons]].
 ![Nose down](images/hud-6.png)
+### Locator line
+At the bore-cross it says 18 and a line points to somewhere outside the HUD. The line is the locater line, it shows the direction to designated radar target when its not in the HUD area, and 18 degrees is the distance from the bore-cross. TA 18 means the target is at angels 18 (18000 ft). F030.1 means the slant distance to target is 30.1 NM. 2 SRM means 2 short range missiles selected (AIM-9).
+![Nose down](images/hud-7.png)
+### TGP outside HUD area
+The `T` next to the speed tape means its showing in true airspeed. The little crossed out square is the direction to the [[TGP]] lock since its not the HUD area.
+![Nose down](images/hud-8.png)
