@@ -1,5 +1,6 @@
 Welcome to the Flightgear F-16 manual!
 
+The manual will cover the F-16 downloaded from master branch in this github. The F-16 you can download in the Flightgear launcher is usually some months behind with bugfixes and features.
 
 [[Download and Install guide|Installation instructions]]
 
