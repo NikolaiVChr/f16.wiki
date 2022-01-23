@@ -13,12 +13,9 @@ Use [[Mastermode buttons]] or key `w`. You can also select weapon on MFD WPN pag
 ## Master-arm switch
 
 It has 3 settings
-- OFF
-  Weapons will not work.
-- ARM
-  Weapons armed and ready
-- SIM
-  Weapons simulate, they will not fire.
+- OFF - Weapons will not work.
+- ARM - Weapons armed and ready if selected.
+- SIM - Weapons simulate, they will not fire. But the aiming will be active.
 
 ## AIMING THE CANNON
 ### EEGS
