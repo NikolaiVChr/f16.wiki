@@ -21,6 +21,7 @@ Notice that even when A/P is enabled you can control the airplane with the stick
 - Gear down
 - Manual Pitch Override on
 - Trim / AP DISC Switch ON
+- When low speed warning tones sound
 
 - ..this section may need more info
        
