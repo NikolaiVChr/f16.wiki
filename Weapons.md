@@ -10,6 +10,16 @@ When MP damage is enabled you cannot load stores in air.
 
 Use [[Mastermode buttons]] or key `w`. You can also select weapon on MFD WPN page top button on right side.
 
+## Master-arm switch
+
+It has 3 settings
+- OFF
+  Weapons will not work.
+- ARM
+  Weapons armed and ready
+- SIM
+  Weapons simulate, they will not fire.
+
 ## AIMING THE CANNON
 ### EEGS
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to EEGS, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
