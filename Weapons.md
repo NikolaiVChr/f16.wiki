@@ -39,9 +39,11 @@ The Fox 1 AIM-7 require you to keep the target locked (STT) during its entire fl
 ### AIM-9
 AIM-9 is fire and forget its whole flight. It can also be launched visually in BORE mode when radar is off. Just place the target within the big cross on the HUD and it will get an IR lock or look at the target with [[HMCS]].
 
-AIM-9 has greater range if it is cooled, that can be done on the [[MFD]] WPN page. Coolant fluid don't last for longer than 30 mins though, so do this some minutes before you expect a "Within Visual Range" fight.
+AIM-9 has greater range if it is cooled, that can be done on the [[MFD]] WPN page. Coolant fluid don't last for longer than 1:30 hours though, so do this some minutes before you expect a "Within Visual Range" fight.
 
-On the WPN page, SPOT can be toggled to SCAN. It will then perform a circular SEAM scan around where its seekerhead is directed to look until its uncaged. Uncaging is normally automatic when it gets a solid track on the target, but it can be switched to manual by toggling TD to BP. Note that SEAM Scan will reduce the seekerheads range.
+On the WPN page, SPOT can be toggled to SCAN. It will then perform a circular SEAM scan around where its seekerhead is directed to look until its uncaged. Note that SEAM Scan will reduce the seekerheads range.
+
+Uncaging is normally automatic when it gets a solid track on the target, but it can be switched to manual by toggling TD to BP.
 
 ## TARGETING POD
 See [[TGP]]
