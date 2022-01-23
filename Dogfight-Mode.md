@@ -10,6 +10,7 @@ Using the FCR cursor to lock up an hostile while you are in turn fight can be ne
 - Countermeasure page will be displayed on the [[DED]].
 - Left MFD will be set to [[FCR]] page.
 - Right [[MFD]] will be set to WPN page.
+- If cannon is set to STRF, it will be set to EEGS.
 
 ## ORANGE PEEL
 This is an arc showing in the [[HUD]]. The filled portion of the arc will always point towards the ground and the ends are parallel to the horizon. When you pitch up the arc will cover less degrees, and pitch down it will cover more degrees. So full circle means you are headed straight down.
