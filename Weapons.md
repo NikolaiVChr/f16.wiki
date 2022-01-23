@@ -1,7 +1,7 @@
 ## Loading up weapons
 
 There is two options
-- Menu->F-16->Quick Presets
+- Menu->F-16->Payload Presets
 - Menu->Equipment->Fuel and Payload
 
 When MP damage is enabled you cannot load stores in air.
