@@ -1,3 +1,15 @@
+## Loading up weapons
+
+There is two options
+- Menu->F-16->Quick Presets
+- Menu->Equipment->Fuel and Payload
+
+When MP damage is enabled you cannot load stores in air.
+
+## Selecting weapons
+
+Use [[Mastermode buttons]] or key `w`. You can also select weapon on MFD WPN page top button on right side.
+
 ## AIMING THE CANNON
 ### EEGS
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to EEGS, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
