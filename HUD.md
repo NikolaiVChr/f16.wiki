@@ -46,6 +46,12 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 ## FLIR in HUD
 [[FLIR in HUD|FLIR]]
 
+## HUD color is faint
+
+If you have trouble seeing the HUD and the colors are faint and not clear, you probably have a graphics card not compatible with the glass effect.
+
+To solve this, go into Menu -> F-16 -> Configation -> Enable Intel compatible HUD
+
 ## Controls that effect HUD
 These are located on left cockpit panel except DRIFT C/O which is on the ICP panel (below the HUD).
 ### HUD VELOCITY
