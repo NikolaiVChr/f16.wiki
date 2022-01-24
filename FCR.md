@@ -4,7 +4,9 @@ If the display is [[sensor of interest (SOI)|MFD#SOI]] you can move a cursor aro
 
 CZ: Cursor zero will reset cursor position.
 
-Note: The radar when started up goes through a Built In Test (BIT) for a couple of minutes.
+Note 1: The radar when started up goes through a Built In Test (BIT) for a couple of minutes.
+
+Note 2: The radar is deactivated when nosewheel on ground.
 
 ## BARS and AZ
 ![image](https://user-images.githubusercontent.com/3764194/146894375-9a009b34-dd60-49c4-8003-757af64e4e05.png)
