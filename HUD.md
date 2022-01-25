@@ -55,24 +55,31 @@ To solve this, go into Menu -> F-16 -> Configation -> Enable Intel compatible HU
 ## Controls that effect HUD
 These are located on left cockpit panel except DRIFT C/O which is on the ICP panel (below the HUD).
 ### HUD VELOCITY
-Can switch the HUD scale to show true or ground speed.
+Can switch the HUD scale to show true or ground speed instead of calibrated.
+- GND SPD: Groundspeed.
+- CAS: Calibrated.
+- TAS: True.
 
 ### HUD SCALES
-Can switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
+- OFF: Switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
+- VAH: Show the scales.
+- VV/VAH: Show the bank angle indicator and vertical speed scale.
 
 ### HUD FPM
 Can switch off the ATTitude lines and/or the Flight Path Marker.
+- OFF: No FPM or attitude lines.
+- FPM: No Attitude lines.
+- ATT/FPM: Both FPM and Attitude lines.
 
 ### HUD ALT
-- RDR sets the altimeter scale to CARA whenever that is available.
-- BARO sets the altimeter scale to barometric.
-- AUTO sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
+- RDR: sets the altimeter scale to CARA whenever that is available.
+- BARO: sets the altimeter scale to barometric.
+- AUTO: sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
 
-### HUD DED
-Will show the [[DED]] display content onto the HUD.
-
-### HUD PFL
-Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
+### HUD DED/PFL
+- DED DATA: Will show the [[DED]] display content onto the HUD.
+- PFL: Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
+- OFF: Neither of them.
 
 ### DRIFT C/O
 Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
