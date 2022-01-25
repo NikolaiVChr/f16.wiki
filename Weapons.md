@@ -49,14 +49,14 @@ First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Th
 ## A/A missiles
 These are AIM-7 (Fox 1), AIM-120 (Fox 3) and AIM-9 (Fox 2).
 
-The AIM-120 can be fired without a lock (MADDOG mode), where it will lock onto anyone it sees in its flightpath.
-
 When a target is in or nearly in maximum range a DLZ indicator will show up on the [[FCR]] and [[HUD]]. The number with the `>` symbol is the closing rate in kt. The triangle is the maximum range. The DLZ is below that divided into zones. From the triangle down to the first horizontal line is the zone is there is almost no chance the missile will hit. From that line and down to the rectangle you have a chance especially if the target do not evade. The rectangle is the zone where even if target evades there is a good chance it can hit. Below the rectangle is the minimum zone, where the target is too close for the weapon.
 
 ![DLZ](images/dlz-1.png)
 
 ### AIM-7
 The Fox 1 AIM-7 require you to keep the target locked (STT) during its entire flight.
+### AIM-120
+The AIM-120 if fired without a lock (MADDOG mode), will lock onto anyone it sees in its flightpath.
 ### AIM-9
 AIM-9 is fire and forget its whole flight. It can also be launched visually in BORE mode when radar is off. Just place the target within the big cross on the HUD and it will get an IR lock or look at the target with [[HMCS]].
 
