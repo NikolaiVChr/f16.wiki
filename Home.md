@@ -8,6 +8,8 @@ The manual will cover the F-16 downloaded from master branch in this github. The
 
 [[Variants and their liveries|Variants and their liveries]]
 
+[[Keyboard Shortcuts]]
+
 [[Starting the Aircraft]]
 
 [[Takeoff and Landing]]
