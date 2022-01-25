@@ -24,7 +24,7 @@ The manual will cover the F-16 downloaded from master branch in this github. The
 
 [[Various Controls]]
 
-[[FAILURES, FAULTS, CAUTIONS and WARNINGS|Warnings]]
+[[Failures, faults, cautions and warnings|Warnings]]
 
 [[Tests]]
 
