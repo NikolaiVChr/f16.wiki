@@ -54,5 +54,7 @@ Polish in block 50/52.
 
 Israeli in block 10, 40 and 50/52.
 
+Romania in block 20.
+
 Block 30 cockpit:
 ![b30](images/b30.png)
