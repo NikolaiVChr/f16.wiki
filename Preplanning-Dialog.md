@@ -12,5 +12,5 @@ You can also load kneeboards. For example kneeboards, look in the f16 folder und
 You can save/load DTC data in this dialog. There following are stored:
 - All [[points|GPS Points]].
 - COM frequencies
-- IFF M4 and Datalink channels.
+- IFF M4 and [[Datalink]] channels.
 
