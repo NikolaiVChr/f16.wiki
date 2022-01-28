@@ -6,6 +6,8 @@ This menu item will bring up a dialog where you can load in threat circles for t
 ### Kneeboards
 You can also load kneeboards. For example kneeboards, look in the f16 folder under Kneeboards.
 
+![Kneeboards](images/knee-1.png)
+
 ### Data Transfer Cartridge 
 You can save/load DTC data in this dialog. There following are stored:
 - All [[points|GPS Points]].
