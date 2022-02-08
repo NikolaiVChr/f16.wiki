@@ -36,25 +36,29 @@ Only block 50/52 and 60 support CFTs.
 They are tied to certain liveries, so if you want them, select a livery that uses them.
 
 ## Liveries
-Variants will have different sets of liveries that can be selected.
+Variants will have different sets of liveries that can be selected. Here they are listed in alphabetical order.
 
-Most of the US aggressor liveries is in block 30.
-
-Greek and Turkish in block 30/50/52.
-
-US in all blocks, except 60.
-
-United Arab Emirates in block 60.
-
-Danish, Belgian, Dutch, Norwegian and Malaysia in block 10/20.
-
-South Korea 20 and 50/52.
-
-Polish in block 50/52.
-
-Israeli in block 10, 40 and 50/52.
-
-Romania in block 20.
+Belgian Air Force (BAC): Blocks 10, 20.
+Chilean Air Force (FACh): Block 50.
+Royal Danish Air Force (RDAF): Block 20.
+Hellenic Air Force (HAF): Blocks 30, 50/52.
+Indonesian Air Force (TNI-AU): Block 20.
+Israeli Air Force (IAF): Blocks 10, 40.
+Italian Air Force (AMI): Block 20.
+Royal Moroccan Air Force (RMAF): Block 52.
+National Aeronautics and Space Administration (NASA): Block 10.
+Royal Norwegian Air Force (RNoAF): Block 20.
+Polish Air Force (PolAF): Block 52.
+Portuguese Air Force (PoAF): Block 20.
+Republic of China Air Force (RoCAF): Block 20.
+Romanian Air Force (RoAF): Block 20.
+Republic of Korea Air Force (RoKAF): Block 52.
+Royal Netherlands Air Force (RNLAF): Blocks 10, 20.
+Turkish Air Force (TuAF): Blocks 30, 50.
+United Arab Emirates Air Force (UAEAF): Block 60.
+United States Air Force (USAF): All Blocks except 60.
+United States Navy (USN): Blocks 20, 30.
+Fictional liveries: Block 60.
 
 Block 30 cockpit:
 ![b30](images/b30.png)
