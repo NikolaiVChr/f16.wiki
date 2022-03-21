@@ -13,7 +13,7 @@ They are numbered like this:
 ## Markpoints
 There are two ways to create a new markpoint.
 ### ICP Panel
-When DED is on page CNI (the default page), click `4` on the ICP panel. The new OFLY mark will be located where you were when clicking the button.
+When DED is on page CNI (the default page), click `7` on the ICP panel. The new OFLY mark will be located where you were when clicking the button.
 ### Target Pod
 When you have locked up something or somewhere with the [[TGP]] click `MARK` in the TGP view, and a TGP mark is created where the lock is.
 ## Datalink Markpoints
