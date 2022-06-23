@@ -36,4 +36,4 @@ Procedure:
 - Set A/P to ALT HOLD
 - Press ADV MODE (big square button above the AP controls in some blocks)
 
-From the ALOW page ([[ICP]] 2) you can change the altitude at which it will fly at under TF ADV (default is 500ft).
+From the ALOW page ([[ICP|DED]] 2) you can change the altitude which it will try to keep when clearing peaks and ridges. Just edit TF ADV (MSL). Default is 500 ft.
