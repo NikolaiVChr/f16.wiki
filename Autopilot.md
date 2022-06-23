@@ -14,19 +14,19 @@ Notice that even when A/P is enabled you can control the airplane with the stick
   - ATT HOLD: Hold current roll attitude
   - STRG SEL: Follow route if its active (on select blocks only)
 
-## Conditions that will disable the autopilot or prevent it from engaging
-- High alpha (Higher than 15 degrees)
-- Refueling door open
-- ALT FLAPS set
-- Gear down
-- Manual Pitch Override on
-- Trim / AP DISC Switch ON
-- When low speed warning tones sound
-
-- ..this section may need more info
-       
 For more detailed help, click the `?` button in top right corner of the autopilot dialog in the menu.
 
+## Conditions that will disable the autopilot or prevent it from engaging
+- High AoA (Higher than 15 degrees)
+- Refueling door commanded open
+- ALT FLAPS enabled
+- Gear down
+- Manual Pitch Override (MPO) enabled
+- Trim / AP DISC Switch enabled
+- When low speed warning tones sound
+
+- ..this section may need more details
+       
 ## Terrain Following
 
 Procedure:
