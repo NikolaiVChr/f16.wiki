@@ -25,7 +25,7 @@ For more detailed help, click the `?` button in top right corner of the autopilo
 - Trim / AP DISC Switch enabled
 - When low speed warning tones sound
 
-- ..this section may need more details
+..this section may need more details
        
 ## Terrain Following
 
