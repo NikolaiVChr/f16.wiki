@@ -26,3 +26,14 @@ Notice that even when A/P is enabled you can control the airplane with the stick
 - ..this section may need more info
        
 For more detailed help, click the `?` button in top right corner of the autopilot dialog in the menu.
+
+## Terrain Following
+
+Procedure:
+- Mount the AN/AAQ-13 LANTIRN Nav Pod on left fuselage pylon. (not all blocks support it)
+- Make sure the aircraft is somewhat level, and that all the conditions for A/P to engage is present.
+- Stick input must be neutral.
+- Set A/P to ALT HOLD
+- Press ADV MODE (big square button above the AP controls in some blocks)
+
+From the ALOW page ([[ICP]] 2) you can change the altitude at which it will fly at under TF ADV (default is 500ft).
