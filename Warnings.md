@@ -4,7 +4,7 @@
 The caution panel is located just forward of the flightstick on right side of the cockpit. The Pilot Fault List Display (PFLD) is located just above the caution panel. The electrical caution panel is located close to the throttle.
 Once a problem is detected the following indications may appear:
 - WARN displayed blinking in the center of the HUD.
-- Intercom voice saying 'Warning', 'Caution' or certain tones.
+- [[Intercom voice|Various Controls#bitching-betty]] saying 'Warning', 'Caution' or certain tones.
 - Various warning lights on right eyebrow right of HUD.
 
 ## MAIN CONTROLS
