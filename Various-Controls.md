@@ -1,23 +1,20 @@
-## CONTROLPANELS and CONFIG
-You can find these in the FG F-16 menu. They contain various aircraft and experience settings. Note that not all 3D controls are present in the control panels!
-
 ## BITCHING BETTY
 That's the nickname of the annunciation voice. :) The control INTERCOM on left panel controls her volume.
 
 ## CARA ALOW
-Combined Altitude Radar Altimeter Automatic LOw altitude Warning. This is a radar altitude warning from Betty when you get below that. The CARA must have view of the ground for this to work. Beside from the menu, this can be entered on the [[DED]].
+Combined Altitude Radar Altimeter Automatic LOw altitude Warning. This is a radar altitude warning from Betty when you get below that. The CARA must have view of the ground for this to work. This can be entered on the [[DED]].
 
 ## MSL FLOOR
-Mean Sea Level altitude advisory Floor. This is when you want Betty to remind you to switch to/from QNH/standard baro pressure. Beside from the menu, this can be entered on the [[DED]].
+Mean Sea Level altitude advisory Floor. This is when you want Betty to remind you to switch to/from QNH/standard baro pressure. This can be entered on the [[DED]].
 
 ## BINGO
-The fuel level where the system and Betty will warn that the fuel is low. Beside from the menu, this can be entered on the [[DED]].
+The fuel level where the system and Betty will warn that the fuel is low. This can be entered on the [[DED]].
 
 ## EMER STORES JETTISON
-This will jettison all A/G ordnance and other payloads like fuel tanks that is not A/A. It will NOT jettison wingtips. Beside from the menu, this can be done by the cockpit control.
+This button will jettison all A/G ordnance and other payloads like fuel tanks that is not A/A. It will NOT jettison wingtips. This cannot be done on the ground unless GND JETT is set to ENABLE.
 
 ## ALT FLAPS
-When set to extend this will deploy flaps as if the gear were extended. They will still retract at higher speeds though. Beside from the menu, this can be done in the cockpit with a switch.
+When set to extend this will deploy flaps as if the gear were extended. They will still retract at higher speeds though. If this is enabled the [[A/P|Autopilot]] wont engage.
 
 ## Navigation Aids
 ### HSI
