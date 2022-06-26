@@ -43,6 +43,8 @@ First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Th
 - AD (arming delay) can be set on WPN [[MFD]] page.
   - The number is delay in seconds, and when changed will be applied to all loaded bombs of same type as currently selected.
 
+![Example WPN page with CBU-87](images/wpn-1.png)
+
 ### AGM-154A JSOW (Joint Standoff Weapon)
 - Long range guided glide bomb. Can be launched by either inputting GPS coordinates in the "Program Target" dialog for a desired spot, or against a TOO (Target Of Opportunity) with a [[targeting pod (TGP)|TGP]] lock. Operational range varies from 70 NM max with GPS to about 34 NM max with TGP lock. Optimal release envelopes are as follows:
   - GPS lock: Release at or above FL420 with speed at or above M1.6 (70 NM and closer).
