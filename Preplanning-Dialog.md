@@ -10,7 +10,7 @@ You can also load kneeboards. For example kneeboards, look in the f16 folder und
 
 ### Data Transfer Cartridge 
 You can save/load DTC data in this dialog. There following are stored:
-- All [[points|GPS Points]].
+- All [[points|GPS Points]]. But not route or HSD lines.
 - COM frequencies
 - IFF M4 and [[Datalink]] channels.
 
