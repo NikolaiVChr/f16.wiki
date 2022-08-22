@@ -9,7 +9,7 @@ GAIN is only used in [[FCR GM mode|Radar GM Mode]].
 If you click on the button for the page you are already in, you get into the main menu.
 
 ## SMS Page
-Clicking on button (OSB) next to a station will select Store Management System page. Each station has 2 or 3 lines of text, that details pylon mounted, rack/rail mounted on pylon and weapon(s) mounted on the rack or directly on the pylon. J-S will jettison the selected station. Not all payload types can be jettisoned, same for racks. If CAT shows greater than 1, then you should set the flightcontrols to CAT III on left panel and opposite.
+Clicking on button (OSB) next to a station will select Store Management System page. Each station has 2 or 3 lines of text, that details pylon mounted, rack/rail mounted on pylon and weapon(s) mounted on the rack or directly on the pylon. S-J will jettison the selected station. Not all payload types can be jettisoned, same for racks. If CAT shows greater than 1, then you should set the flightcontrols to CAT III on left panel and opposite.
 
 ![hsd](images/sms-1.png)
 
