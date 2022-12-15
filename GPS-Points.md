@@ -4,7 +4,7 @@ They are numbered like this:
 - #000 to #099 reserved for for route (read-only). Only the [[Route-manager can write to them|Navigation]]
 - #100 to #199 are HSD lines 1 (read-only). Only the [[Preplanning Dialog]] can write to them.
 - #200 to #299 are HSD lines 2 (read-only). Only the [[Preplanning Dialog]] can write to them.
-- #300 to 305 are for threat circles.
+- #300 to 314 are for threat circles.
 - #350 to #359 for pilot mnemonics.
 - #400 to #404 are own OFLY/[[TGP]] marks.
 - #450 to 454 are for DLNK marks.
