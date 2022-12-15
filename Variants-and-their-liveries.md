@@ -48,7 +48,7 @@ Hellenic Air Force (HAF): Blocks 30, 50/52.
 
 Indonesian Air Force (TNI-AU): Block 20.
 
-Israeli Air Force (IAF): Blocks 10, 40.
+Israeli Air Force (IAF): Blocks 10, 30, 40.
 
 Italian Air Force (AMI): Block 20.
 
