@@ -56,6 +56,9 @@ First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Th
   - GPS lock: Release at or above FL420 with speed at or above M1.6 (70 NM and closer).
   - [[TGP]] lock (TOO): Release at or above FL340 with speed at or above M1.3 (34 NM and closer).
 
+### AGM-158 JASSM (Joint Air-to-Surface Standoff Missile)
+- Long range guided cruise missile. Can be launched by inputting GPS coordinates in the "Program Target" dialog for the desired target. Max operational range is 200NM.
+
 ## A/A missiles
 These are AIM-7 (Fox 1), AIM-120 (Fox 3) and AIM-9 (Fox 2).
 
