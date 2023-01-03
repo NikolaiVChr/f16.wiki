@@ -14,6 +14,7 @@ Using the FCR cursor to lock up an hostile while you are in turn fight can be ne
 - FPM will be decluttered.
 - Airspeed indicator will be calibrated.
 - Altitude indicator will be barometric.
+- If master-arm is ON when entering this mode, all AIM-9 will be set to cool.
 
 ## ORANGE PEEL
 This is an arc showing in the [[HUD]]. The filled portion of the arc will always point towards the ground and the ends are parallel to the horizon. When you pitch up the arc will cover less degrees, and pitch down it will cover more degrees. So full circle means you are headed straight down.
