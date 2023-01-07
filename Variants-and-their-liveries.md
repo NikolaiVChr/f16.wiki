@@ -27,7 +27,8 @@ changes. There is also small changes in tail for different variants with and wit
 ## Displays
 Block 40 and 42 will have a different [[HUD]] called WAR HUD. Besides from looking different it supports [[FLIR]].
 
-The MFDs (the two square displays) is monochrome green in block YF, 10 and 30.
+The Multi-Function Displays (MFD, the two square displays) are monochrome green in Blocks YF, 10 and 30 while are colored in all other variants.
+Block 60 features a Central Display Unit (CDU) display which replaces the instruments on the pedestal.
 
 ## Conformal Fuel Tanks
 
@@ -75,6 +76,13 @@ Turkish Air Force (TuAF): Blocks 30, 50.
 United Arab Emirates Air Force (UAEAF): Block 60.
 
 United States Air Force (USAF): All Blocks except 60.
+- ACC: Blocks 10, 20, 30/32, 42 and 50/52.
+- AETC: None.
+- AFMC: Blocks 30, 50.
+- AFRC: Block 30.
+- ANG: Blocks 30/32, 42 and 52.
+- USAFE: Blocks 30, 40 and 50.
+- PACAF: Blocks 30, 40 and 50.
 
 United States Navy (USN): Blocks 20, 30.
 
