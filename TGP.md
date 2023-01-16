@@ -1,6 +1,6 @@
 # Target Pod
 
-There are various target pods that can be mounted on right fuselage hardpoint.
+There are various target pods that can be mounted on right fuselage hardpoint. The block 60 has a built-in target pod, so no need to mount one in that.
 
 To use it you must be airborne, click on TGP on one the the [[MFD]]s. You need to wait some minutes for timeout after mounting it.
 
