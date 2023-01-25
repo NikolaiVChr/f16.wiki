@@ -37,7 +37,7 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 - EHSI: To enable localizer in HUD click the 'M' knob on centerpanel [[EHSI|Various Controls#EHSI]] to get to a PLS mode.
 - It can show both glidepath and ILS, with vertical and horizontal lines.
 - If a line is centered on the FPM and segmented it means it's invalid.
-- If a line is not centered but segmented it means it's valid but out of range.
+- If a line is not centered but segmented it means it's invalid but in range. (the aircraft is not in the localizer cone)
 - If a line is not segmented, it's in range and valid.
 - Keep the lines centered on the FPM to aim for the localizer beams.
 
