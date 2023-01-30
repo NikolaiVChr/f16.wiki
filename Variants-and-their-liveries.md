@@ -25,7 +25,7 @@ Different Blocks have different sets of cockpit panels, [[MFD]]s and HSI/EHSI, a
 changes. There is also small changes in tail for different variants with and without braking chute.
 
 ## Displays
-Block 40 and 42 will have a different [[HUD]] called WAR HUD. Besides from looking different it supports [[FLIR]].
+Block 40 and 42 feature a larger, bigger [[HUD]] called Wide Angle Raster (WAR) HUD. Besides from looking different it supports [[FLIR]].
 
 The Multi-Function Displays (MFD, the two square displays) are monochrome green in Blocks YF, 10 and 30 while are colored in all other variants.
 Block 60 features a Central Display Unit (CDU) display which replaces the instruments on the pedestal.
