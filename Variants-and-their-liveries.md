@@ -1,20 +1,20 @@
 # Variants
 ## Engines and Aerodynamics
 ```
-- F-16E Block 60            : 19000/32500 lbf. Large horz. tail (mod. aero data).
-- F-16CJ Block 52           : 17800/29000 lbf. Large horz. tail (mod. aero data).
-- F-16CJ Block 50           : 17000/29000 lbf. Large horz. tail (mod. aero data).
-- F-16CM Block 42  (CCIP)   : 14670/23830 lbf. Large horz. tail (mod. aero data).
-- F-16CM Block 40  (CCIP)   : 18330/28620 lbf. Large horz. tail (mod. aero data).
-- F-16C Block 32            : 14670/23830 lbf. Large horz. tail (mod. aero data).
-- F-16C Block 30            : 18330/28620 lbf. Large horz. tail (mod. aero data).
-- F-16AM Block 20 (MLU 4.3) : 14670/23830 lbf. Small horz. tail (auth. aero data).
-- F-16A Block 10            : 14670/23830 lbf. Small horz. tail (auth. aero data). 
+- F-16E Block 60            : 19000/32500 lbf, F110-GE-132. Large horz. tail (mod. aero data).
+- F-16CJ Block 52           : 17800/29000 lbf, F100-PW-229. Large horz. tail (mod. aero data).
+- F-16CJ Block 50           : 17000/29000 lbf, F110-GE-129. Large horz. tail (mod. aero data).
+- F-16CM Block 42  (CCIP)   : 14670/23830 lbf, F100-PW-220. Large horz. tail (mod. aero data).
+- F-16CM Block 40  (CCIP)   : 18330/28620 lbf, F110-GE-100. Large horz. tail (mod. aero data).
+- F-16C Block 32            : 14670/23830 lbf, F100-PW-220. Large horz. tail (mod. aero data).
+- F-16C Block 30            : 18330/28620 lbf, F110-GE-100. Large horz. tail (mod. aero data).
+- F-16AM Block 20 (MLU 4.3) : 14670/23830 lbf, F100-PW-220. Small horz. tail (auth. aero data).
+- F-16A Block 10            : 14670/23830 lbf, F100-PW-200. Small horz. tail (auth. aero data). 
                               Engine has authentic power curves.
-- YF-16                     : 14670/23830 lbf. Small horz. tail (auth. aero data). 
+- YF-16                     : 14670/23830 lbf, F100-PW-200. Small horz. tail (auth. aero data). 
                               Engine has authentic power curves. The FBW in this variant has no spin,
                               nose-slide or deep stall protection.
-- F-16 Simplified           : 17800/29000 lbf. 
+- F-16 Simplified           : 17800/29000 lbf, F100-PW-200.
                               Uses custom FBW, which can be switched off, made for FG and aero data.
                               It is a simplified version of the other versions.
 ```
