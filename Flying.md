@@ -7,6 +7,9 @@ Do not exceed Mach 2.05 or 800 KCAS.
 Do not roll faster than 225 kt groundspeed for the main landing gear tires, or 217 kt for the nose wheel tire. 
 Do not operate below 200 kt with cat III [[stores|Weapons]], unless for landing or take-off.
 
+## DIGITAL BACKUP
+On blocks with a digital FBW system there is a Digital Backup Unit (DBU) which can be switched to. A warning light will illuminate. Protections are more limited and not as fine grained.
+
 ## NIGHTTIME FLYING
 There is flood and instrument lights that can be turned up. Furthermore with ALS graphics setting and higher shader setting there is also landing and taxi light. There is also [[FLIR]] in the HUD.
 
