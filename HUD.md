@@ -53,12 +53,7 @@ If you have trouble seeing the HUD and the colors are faint and not clear, you p
 To solve this, go into Menu -> F-16 -> Configation -> Enable Intel compatible HUD
 
 ## Controls that effect HUD
-These are located on left cockpit panel except DRIFT C/O which is on the ICP panel (below the HUD).
-### HUD VELOCITY
-Can switch the HUD scale to show true or ground speed instead of calibrated.
-- GND SPD: Groundspeed.
-- CAS: Calibrated.
-- TAS: True.
+These are located on right cockpit panel (HUD Remote Control Panel), except DRIFT C/O which is on the ICP panel (below the HUD).
 
 ### HUD SCALES
 - OFF: Switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
@@ -67,22 +62,33 @@ Can switch the HUD scale to show true or ground speed instead of calibrated.
 
 ### HUD FPM
 Can switch off the ATTitude lines and/or the Flight Path Marker.
-- OFF: No FPM or attitude lines.
+- OFF: No FPM or Attitude lines.
 - FPM: No Attitude lines.
 - ATT/FPM: Both FPM and Attitude lines.
-
-### HUD ALT
-- RDR: sets the altimeter scale to CARA whenever that is available.
-- BARO: sets the altimeter scale to barometric.
-- AUTO: sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
 
 ### HUD DED/PFL
 - DED DATA: Will show the [[DED]] display content onto the HUD.
 - PFL: Will copy the [[Pilot Fault List Display|Warnings#Faults]] onto the HUD.
 - OFF: Neither of them.
 
+### HUD VELOCITY
+Can switch the HUD scale to show true airspeed or ground speed instead of calibrated airspeed.
+- GND SPD: Ground speed.
+- CAS: Calibrated airspeed.
+- TAS: True airspeed.
+
+### HUD ALT
+- RDR: sets the altimeter scale to CARA whenever that is available.
+- BARO: sets the altimeter scale to barometric.
+- AUTO: sets the altimeter scale to thermometer CARA at low AGL and barometric at higher AGL.
+
+### HUD BRT
+- DAY: Full symbology brightness range available.
+- AUTO: Environment light adjusted symbology brightness range available.
+- NIGHT: Half symbology brightness range available.
+
 ### DRIFT C/O
-Drift cutoff will force flightpath marker and pitch ladder to stay in the middle of the HUD.
+Drift cutoff will force flight path marker and pitch ladder to stay in the middle of the HUD.
 
 ## Examples
 ### Ready for takeoff
@@ -94,7 +100,7 @@ On left side the speed tape shows 4, that means 4 kt of wind since we are still.
 
 ![Ready for takeoff](images/hud-1.png)
 ### Nose down
-The big X and FLYUP text means we are about to hit the ground. The orange peel is showing, meaning we are in [[dogfight (DGFT)|Dogfight Mode]] mode. NO RAD means our radar is in standby mode. On the right isde the empty rectangle means the CARA radar altimeter cannot measure our altitude due to our attitude. Our mach speed is 0.17 and current G is 0.3. The little C next to the speed scale means its calibrated airspeed its currently showing (default setting).
+The big X and FLYUP text means we are about to hit the ground. The orange peel is showing, meaning we are in [[dogfight (DGFT)|Dogfight Mode]] mode. NO RAD means our radar is in standby mode. On the right side the empty rectangle means the CARA radar altimeter cannot measure our altitude due to our attitude. Our mach speed is 0.17 and current G is 0.3. The little C next to the speed scale means its calibrated airspeed its currently showing (default setting).
 
 ![Nose down](images/hud-2.png)
 ### Steerpoint active
