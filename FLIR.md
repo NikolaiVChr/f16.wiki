@@ -1,5 +1,9 @@
 ## Forward Looking Infrared in HUD
-To use FLIR you must fly block 40 or 42. You must also load up the LANTIRN Nav Pod.
+To use FLIR you must fly a specific combination of components:
+ * Select block 40 or 42 to fly. 
+ * You must load up the LANTIRN Nav Pod.
+
+The LANTIRN Nav Pod can be loaded through menu Equipment -> Fuel and Payload -> Left Fuselage Pylon. Select "AN/AAQ-13 LANTIRN Nav Pod" from the dropdown list.
 
 On the ICP the 2 right-most wheels will control brightness and Contrast.
 
