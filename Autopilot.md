@@ -29,11 +29,13 @@ For more detailed help, click the `?` button in top right corner of the autopilo
        
 ## Terrain Following
 
+Only available on block 40 to 52
+
 Procedure:
-- Mount the AN/AAQ-13 LANTIRN Nav Pod on left fuselage pylon. (not all blocks support it)
+- Mount the AN/AAQ-13 LANTIRN Nav Pod on left fuselage pylon.
 - Make sure the aircraft is somewhat level, and that all the conditions for A/P to engage is present.
 - Stick input must be neutral.
 - Set A/P to ALT HOLD
-- Press ADV MODE (big square button above the AP controls in some blocks)
+- Press ADV MODE (big square button above the AP controls)
 
 From the ALOW page ([[ICP|DED]] 2) you can change the altitude which it will try to keep when clearing peaks and ridges. Just edit TF ADV (MSL). Default is 500 ft.
