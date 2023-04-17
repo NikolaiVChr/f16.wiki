@@ -1,5 +1,21 @@
 # Head Up Display
-The speed in the HUD is calibrated airspeed per default, and always when gear is commanded down. It can be switched on the HUD control panel right of the flightstick.
+The HUD image is made up of symbology and optionally a [[FLIR]] image.
+
+The symbology consists of scales and text. Much of this can be controlled from the HUD control panel right of the flightstick.
+
+The HUD only works if the power for the up-front controls is switched on and the Symbology Intensity thumb wheel on top left hand side of the ICP is turned upwards.
+
+## Center scale:
+Pitch Ladder and Flight Path Marker.
+
+## Scale top side:
+This is the heading indication.
+
+## Scale left side:
+The speed in the HUD is calibrated airspeed per default, and always when gear is commanded down.
+
+## Scale right side:
+The altitude either from the altimeter, or the radar altimeter.
 
 ## Text upper left side:
 - Current G force.
@@ -43,17 +59,14 @@ The speed in the HUD is calibrated airspeed per default, and always when gear is
 
 ![ils](images/ils-1.png)
 
-## FLIR in HUD
-[[FLIR in HUD|FLIR]]
-
 ## HUD color is faint
 
 If you have trouble seeing the HUD and the colors are faint and not clear, you probably have a graphics card not compatible with the glass effect.
 
-To solve this, go into Menu -> F-16 -> Configation -> Enable Intel compatible HUD
+To solve this, go into Menu -> F-16 -> Configuration -> Enable Intel compatible HUD
 
 ## Controls that effect HUD
-These are located on right cockpit panel (HUD Remote Control Panel), except DRIFT C/O which is on the ICP panel (below the HUD).
+These are located on right cockpit panel (HUD Remote Control Panel), except DRIFT C/O and Symbology Intensity which are on the ICP (below the HUD).
 
 ### HUD SCALES
 - OFF: Switch the HUD Velocity, Altitude and Heading scales off, the digital readouts will remain though.
@@ -92,11 +105,11 @@ Drift cutoff will force flight path marker and pitch ladder to stay in the middl
 
 ## Examples
 ### Ready for takeoff
-On left side the thermometer radar altitude scale is shown, it is only shown at low altitudes. It is currently around 0 ft, the `T` symbol at 500 ft is the CARA ALOW setting.
+On right side the thermometer radar altitude scale is shown, it is only shown at low altitudes. It is currently around 0 ft, the `T` symbol at 500 ft is the CARA ALOW setting.
 
 At top it is seen the magnetic heading is 145. The upper-left `*` means the HUD is Sensor of Interest, so you will need to switch SOI to move the radar cursor on the [[MFD]]. The horizon line is on the runway, that means the runway not level, but going upwards from us.
 
-On left side the speed tape shows 4, that means 4 kt of wind since we are still. Upper left shown 1.0 G currently and mid-left 0.00 Mach and 1.0 G force maximum pulled. BRAKES tells us the parking brakes are on.
+On left side the speed tape shows 4, that means 4 kt of wind since we are stationary. Upper left shown 1.0 G currently and mid-left 0.00 Mach and 1.0 G force maximum pulled. BRAKES tells us the parking brakes are on.
 
 ![Ready for takeoff](images/hud-1.png)
 ### Nose down
@@ -106,7 +119,7 @@ The big X and FLYUP text means we are about to hit the ground. The orange peel i
 ### Steerpoint active
 This time the rectangle has a number in it and `AR`, this means the CARA system, gives us a radar altitude of 11900 ft. There is also a small symbol in upper right side, that is the great circle steering cue, often shortened to the tadpole. It shows the direction to current steerpoint and follows the FPM up and down in the HUD. The FPM is located approx 3 degrees below the bore-cross, that is estimated by looking at the pitch ladder, so this means we are flying with 3 degs angle of attack (AoA or alpha).
 
-On right lower side we see B 34.9, thats the slant (direct through the air, ignoring earth curvature) distance to the steerpoint in NM. 0.04 means we will be there in 4 minutes if we fly straight towards it at current speed. 34>1 means 34 NM to steerpoint number 1 (along the earths curvature). BRAKES means the parking brakes has been activated while in air, not so well done.
+On right lower side we see B 34.9, that's the slant (direct through the air, ignoring earth curvature) distance to the steerpoint in NM. 0.04 means we will be there in 4 minutes if we fly straight towards it at current speed. 34>1 means 34 NM to steerpoint number 1 (along the earths curvature). BRAKES means the parking brakes has been activated while in air, not so well done.
 
 ![Steerpoint](images/hud-3.png)
 ### EEGS
