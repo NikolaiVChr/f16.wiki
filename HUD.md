@@ -6,10 +6,10 @@ The symbology consists of scales and text. Much of this can be controlled from t
 The HUD only works if the power for the up-front controls is switched on and the Symbology Intensity thumb wheel on top left hand side of the ICP is turned upwards.
 
 ## Center scale:
-Pitch Ladder and Flight Path Marker.
+Pitch Ladder and Flight Path Marker. With the gear commanded down an AoA bracket is shown as well.
 
 ## Scale top side:
-This is the heading indication.
+This is the heading indication. Once the gear is commanded up, this horizontal scale moves below the left and right side scales.
 
 ## Scale left side:
 The speed in the HUD is calibrated airspeed per default, and always when gear is commanded down.
