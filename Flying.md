@@ -3,9 +3,10 @@ The FBW in most variant will try to protect and escape the aircraft from deep st
 In the YF-16 to escape spins, apply rudder opposite of spin direction and ailerons into the spin direction while pitching down and throttle back. This will often get you into the deep stall where you will rock your way out of that. If you get close to ground in a departure use key 'F6' to eject.
 
 ## LIMITS
-Do not exceed Mach 2.05 or 800 KCAS.
-Do not roll faster than 225 kt groundspeed for the main landing gear tires, or 217 kt for the nose wheel tire. 
-Do not operate below 200 kt with cat III [[stores|Weapons]], unless for landing or take-off.
+* Do not exceed Mach 2.05 or 800 KCAS.
+* Do not roll faster than 225 kt groundspeed for the main landing gear tires, or 217 kt for the nose wheel tire. 
+* Do not operate below 200 kt with cat III [[stores|Weapons]], unless for landing or take-off.
+* Do not exceed 300 kt with gear extended.
 
 ## DIGITAL BACKUP
 On blocks with a digital FBW system there is a Digital Backup Unit (DBU) which can be switched to. A warning light will illuminate. Protections are more limited and not as fine grained.
