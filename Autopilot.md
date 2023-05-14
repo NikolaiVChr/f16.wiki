@@ -29,10 +29,10 @@ For more detailed help, click the `?` button in top right corner of the autopilo
        
 ## Terrain Following
 
-Only available on block 40 to 52
+Only available on block 40 to 60
 
 Procedure:
-- Mount the AN/AAQ-13 LANTIRN Nav Pod on left fuselage pylon.
+- Mount the AN/AAQ-13 LANTIRN Nav Pod on left fuselage pylon. (not needed in block 60)
 - Make sure the aircraft is somewhat level, and that all the conditions for A/P to engage is present.
 - Stick input must be neutral.
 - Set A/P to ALT HOLD
