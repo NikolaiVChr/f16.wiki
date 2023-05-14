@@ -21,7 +21,7 @@ The caution panel lights can light up at failures or various misconfigurations. 
 ## Fault system
 On the pilot fault list top it will either say nothing, ENG, AV or FLCS. Or more at once. ENG is engines fault(s), FLCS is flight control system fault(s), AV is aviation faults. It will show up to three faults at the same time, and if they are really serious a warning will be issued on the HUD and by voice (to stop that click WARN RESET switch).
 
-![PFLD](https://i.postimg.cc/9MFqfsCk/image.png)
+![PFLD](https://i.postimg.cc/wtZBfft5/image.png)
 
 To acknowledge the three shown faults, click F-ACK. If there are more than three faults, it will then show the next three and so on. If all faults have been acknowledged and F-ACK is clicked again, all faults will return to the display. The display content can also be shown on the HUD. To do that set the switch on the left side of the flightstick to PFL. The fault system right now is seperate from the Caution system. In the real jet they have some overlap, but that is not modeled.
 
