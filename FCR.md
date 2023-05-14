@@ -126,7 +126,7 @@ The one with circle around is the target that the missile will go after:
 Same principles as RWS, but with slower scan rate and more sensitive, so can pick up smaller RCS.
 
 Also has a SAM submode like RWS.
-### VSR
+### VS
 Velocity Search. Even more sensitive than LRS.
 
 Up/down in the MFD display is the closing speed. Note the speed indicator ticks appearing in right side of display. 1000 kt is at top, 0 kt at bottom.
@@ -182,7 +182,7 @@ That will happen when it gets closer than 3 nm.
 
 **Which CRM mode can see a target furthest out?**
 
-1 - VSR
+1 - VS
 
 2 - LRS
 
