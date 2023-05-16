@@ -6,16 +6,18 @@ They are numbered like this:
 - #200 to #299 are HSD lines 2 (read-only). Only the [[Preplanning Dialog]] can write to them.
 - #300 to 314 are for threat circles.
 - #350 to #359 for pilot mnemonics.
-- #400 to #404 are own OFLY/[[TGP]] marks.
+- #400 to #404 are own OFLY/[[HUD]]/[[TGP]] marks.
 - #450 to 454 are for DLNK marks.
 - #500 is WPN program GPS coords.
 - #555 is Bulls-eye.
 ## Markpoints
-There are two ways to create a new markpoint.
+There are 3 ways to create a new markpoint (own).
 ### ICP Panel
 When DED is on page CNI (the default page), click `7` on the ICP panel. The new OFLY mark will be located where you were when clicking the button.
 ### Target Pod
 When you have locked up something or somewhere with the [[TGP]] click `MARK` in the TGP view, and a TGP mark is created where the lock is.
+### HMCS
+Start the [[HMCS]], make HUD [[SOI]], look out the canopy on something, hold down key `l` or cursor-click button for half a second. The new mark will be located where you aimed when clicking the button.
 ## Datalink Markpoints
 See [[Datalink]] for how to transmit a point.
 ## Pilot mnemonics
