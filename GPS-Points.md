@@ -17,7 +17,7 @@ When DED is on page CNI (the default page), click `7` on the ICP panel. The new 
 ### Target Pod
 When you have locked up something or somewhere with the [[TGP]] click `MARK` in the TGP view, and a TGP mark is created where the lock is.
 ### HMCS
-Start the [[HMCS]], make HUD [[SOI]], look out the canopy on something, hold down key `l` or cursor-click button for half a second. The new mark will be located where you aimed when clicking the button.
+Start the [[HMCS]], make HUD SOI (`Shift-UpArrow` keys on keyboard), look out the canopy on something, hold down key `l` or cursor-click button for half a second. The new mark will be located where you aimed when clicking.
 ## Datalink Markpoints
 See [[Datalink]] for how to transmit a point.
 ## Pilot mnemonics
