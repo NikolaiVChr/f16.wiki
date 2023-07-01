@@ -27,10 +27,11 @@ The sides of the funnel is computed for a 35 ft wingspan, so if you are aiming a
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to STRF, fly near ground to get a pipper aim on the HUD, for prediction of where your rounds will hit.
 
 ## Releasing A/G ordnance
-First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Thirdly select the arm (use 'w' key or click buttons 'A-A' or 'A-G' under the [[HUD]]). Fourthly make sure a target is designated, unless you want to use unguided bombs in CCIP mode, then a target is not needed.
+First, mount some armament. Secondly, make sure master arm (key 'm') is enabled. Thirdly select the arm (use 'w' key or click buttons 'A-A' or 'A-G' under the [[HUD]]). Fourthly make sure a target is designated, unless you want to use unguided bombs in CCIP mode, then a target is not needed.
+For guided weapons, an internal battery needs to be powered on before being able to operate them. This can be done in the WPN page for each store. Start-up times and lasting times vary for each store. Once the battery runs out of charge, the weapon will not be able to guide itself anymore to the target, therefore manage your time wisely.
 
 ### Bombs
-- For GBU-12 and GBU-24 make sure laser is armed.
+- For GBU-12 and GBU-24 make sure the laser is armed.
 - Release mode can be set with WPN page, options are CCIP and CCRP.
   - CCRP: When getting close to target a vertical line will appear in the HUD. Align flight path indicator on the line, when a small horizontal line on that line starts dropping down and reaches another line then it's time to release (key 'e' or 'trigger').
   - CCIP: A line from FPM to a round pipper is displayed when close enough to the ground, maneuver the pipper to be over the target and release (key 'e' or 'trigger').
