@@ -52,12 +52,13 @@ First mount some armament. Secondly make sure masterarm (key 'm') is enabled. Th
 - Optimal launch altitudes are between 500ft and 5000ft AGL. Ensure there aren't any significant terrain obstacles along the missile's flight path (hills, mountains, high islands). If flying really low towards a ship or frigate, a pull-up prior to firing is recommended to make sure the missile has proper room to cruise to the destination and can maintain a lock throughout the flight.
 
 ### AGM-154A JSOW (Joint Standoff Weapon)
-- Long range guided glide bomb. Can be launched by either inputting GPS coordinates in the "Program Target" dialog for a desired spot, or against a TOO (Target Of Opportunity) with a [[targeting pod (TGP)|TGP]] lock. Operational range varies from 70 NM max with GPS to about 34 NM max with TGP lock. Optimal release envelopes are as follows:
+- Long-range guided glide bomb. Can be launched by either inputting GPS coordinates in the "Program Target" dialog for a desired spot, or against a TOO (Target Of Opportunity) with a [[targeting pod (TGP)|TGP]] lock. Operational range varies from 70 NM max with GPS to about 34 NM max with TGP lock. Optimal release envelopes are as follows:
   - GPS lock: Release at or above FL420 with speed at or above M1.6 (70 NM and closer).
   - [[TGP]] lock (TOO): Release at or above FL340 with speed at or above M1.3 (34 NM and closer).
 
 ### AGM-158 JASSM (Joint Air-to-Surface Standoff Missile)
-- Long range guided cruise missile. Can be launched by inputting GPS coordinates in the "Program Target" dialog for the desired target. Max operational range is 200NM.
+- Long-range guided cruise missile. Can be launched by inputting GPS coordinates in the "Program Target" dialog for the desired target. Max operational range is 200NM.
+Optimal release envelope: at or above FL220 and speed not exceeding M0.9.
 
 ## A/A missiles
 These are AIM-7 (Fox 1), AIM-120 (Fox 3) and AIM-9 (Fox 2).
