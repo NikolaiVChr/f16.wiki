@@ -33,7 +33,7 @@ For guided weapons, an internal battery needs to be powered on before being able
 ### Bombs
 - For GBU-12 and GBU-24 make sure the laser is armed.
 - Release mode can be set with WPN page, options are CCIP and CCRP.
-  - CCRP: When getting close to target a vertical line will appear in the HUD. Align flight path indicator on the line, when a small horizontal line on that line starts dropping down and reaches another line then it's time to release (key 'e' or 'trigger').
+  - CCRP: When getting close to target a vertical line will appear in the HUD. Align flight path indicator on the line, then hold in trigger (key 'e' or 'trigger'), when a small horizontal line on that line starts dropping down and reaches another line then it will release and you can let go of trigger.
   - CCIP: A line from FPM to a round pipper is displayed when close enough to the ground, maneuver the pipper to be over the target and release (key 'e' or 'trigger').
 - SGL or PAIR mode can be set on WPN [[MFD]] page.
   - SGL: single release.
