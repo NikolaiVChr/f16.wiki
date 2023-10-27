@@ -48,18 +48,27 @@ For guided weapons, an internal battery needs to be powered on before being able
 ![Example WPN page with CBU-87](images/wpn-1.png)
 
 #### CCRP details
-You need a lock, either with ground radar or [[TGP]] to use CCRP. On MFD WPN page switch to CCRP. 
+You need a lock, either with ground radar or [[TGP]] to use CCRP. On MFD WPN page switch to CCRP.
+ 
 If it is laser guided bombs, such as GBU-12/24 then laser must be armed also. Same applies for GBU-54 if you on WPN page has set it to GPS-LASR. Notice, if you fly too high then the laser wont arm, best is to be no higher than 15000 ft barometric.
+
 Also on WPN page, make sure it say RDY next to the bomb type. If not, check that master-arm is armed and not in SIM or OFF.
+
 In the right lower side of the HUD, when the bomb drop line shows, there will be a number. For example 000:27 means there is 27 seconds till release. When there is about 10 seconds, start to hold trigger and keep it held till after FPM starts blinking.
+
 You hold the trigger too late if the flight path marker blinks when you hold it.
+
 You should hold till after FPM starts blinking. And make sure FPM is on the vertical line until it starts blinking, keep adjusting to make that happen, then continue to hold it till all the ordnance you programmed it to drop has been released.
+
 No need to dive onto target, like often done in CCIP, just fly level above it.
 
 #### CCIP Details
 On MFD WPN page switch to CCIP after selecting your bombs. Dive down on the target, no need to have anything locked, a shallow dive is often the best.
+
 When you are close enough a round circle will appear below the FPM with a line going to the FPM. The circle is called a pipper.
+
 Aim the pipper onto the target and release. If it displays LOW next to the FPM, it means the bomb(s) wont have time to arm themselves.
+
 If that happens, then either drop higher or change the arm delay (AD setting on WPN page). It can also help to fly slower, so you have more time to aim, before getting too low. Just beware that changing the arm delay can risk the bomb hitting yourself.
 
 ### AGM-84D Harpoon
