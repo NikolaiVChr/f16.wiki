@@ -23,9 +23,19 @@ Horizontal Situation Display. Shows [[route|Navigation]], aircraft on [[datalink
 - CPL: Range will follow radar distance so that entire radar range is within the HSD.
 - DCPL: Range can be set independently of radar range by clicking on the up/down arrows.
 
-In F-16 menu you can load Lines 1 (full drawn) and Lines 2 (segmented) in [[Preplanning Dialog]]. Those will also be shown on the HSD.
+In F-16 menu you can load Lines 1 to 4 in [[Preplanning Dialog]]. Those will also be shown on the HSD.
 
 ![hsd](images/hsd-1.png)
+
+### HSD cursors
+When FCR is shown on the other MFD, a cursor that looks like the FCR cursor is shown on the HSD. That is called a ghost cursor, and will indicate where in the HSD the radar cursor is located.
+When HSD is SOI there will be a HSD cursor. That cursor is controlled same way as the [[FCR]] cursor. It can be used for these operations:
+- Select steerpoints on route
+- Select points on lines
+- Select threat circles
+- Select bullseye
+- Select markpoints
+- It is not able to select radar targets or DLNK targets
 
 ## WPN Page
 Details about current selected weapon(s), see more info on its details in the [[Weapons]] section.
@@ -40,3 +50,4 @@ Swap what is shown on the displays from left to right and opposite.
 
 ## SOI
 The Sensor of Interest (SOI) is selected using DMS (Shift + Arrow Key). DMS Forward selects HUD as SOI. DMS Aft selects the left MFD as SOI, and further DMS Aft toggles between left / right MFD. The SOI may then be manipulated with the cursor (only enabled for FCR as of now).
+Some pages will show the text NOT SOI when they are not soi. Pages that are soi, will have a full drawn outline on the display.
