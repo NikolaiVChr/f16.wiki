@@ -49,7 +49,7 @@ On the CNTL page you can set how many history bleps of that kind it should show 
 
 <img src="https://user-images.githubusercontent.com/3764194/146895522-c8fc6692-bfef-43ab-b665-50361afa858f.png" width="300">
 
-Some of the bleps will have a small tail. These hotlines indicate relative speed of the contact within the line-of-sight from the radar, so they will point only up or down.
+Some of the bleps will have a small tail as can be seen in the image below. These hotlines indicate relative speed of the contact within the line-of-sight from the radar, so they will point only up or down.
 
 ![blep hotlines](images/hotlines.png)
 
