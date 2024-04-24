@@ -2,14 +2,16 @@
 In the DED you can find all these points in the STPT page.
 They are numbered like this:
 - #000 to #099 reserved for for route (read-only). Only the [[Route-manager can write to them|Navigation]]
-- #100 to #199 are HSD lines 1 (read-only). Only the [[Preplanning Dialog]] can write to them.
-- #200 to #299 are HSD lines 2 (read-only). Only the [[Preplanning Dialog]] can write to them.
+- #100 to #199 are HSD lines 1.
+- #200 to #299 are HSD lines 2.
 - #300 to 314 are for threat circles.
 - #350 to #359 for pilot mnemonics.
 - #400 to #404 are own OFLY/[[HUD]]/[[TGP]] marks.
 - #450 to 454 are for DLNK marks.
 - #500 is WPN program GPS coords.
 - #555 is Bulls-eye.
+- #600 to #699 are HSD lines 3.
+- #700 to #799 are HSD lines 4.
 ## Markpoints
 There are 3 ways to create a new markpoint (own).
 ### ICP Panel
@@ -25,7 +27,7 @@ You can store anything you like here. They are not used for anything, but can be
 ## Steerpoints and route
 See [[Navigation]] for more info.
 ## HSD Lines
-They are shown on the [[MFD]] HSD page. Lines 1 is full drawn and Lines 2 is segmented.
+They are shown on the [[MFD]] HSD page.
 
 Use [[Preplanning Dialog]] to load them in.
 ## Weapon GPS coordinates
@@ -33,7 +35,7 @@ This is mainly used for standoff [[weapons]], but can also be used by GPS weapon
 
 See `Menu->F16->Program Target` in the sim.
 ## HSD Threat circles
-These can be programmed in the [[Preplanning Dialog]], or the DED STPT pages #300 to #305. Or you can copy another point in their STPT address.
+These can be programmed in the [[Preplanning Dialog]], or the DED STPT pages #300 to #314. Or you can copy another point in their STPT address.
 
 They are shown on the HSD, typically used to warn pilot of ground based danger, like SAMs or AAA.
 ## Bulls-eye
