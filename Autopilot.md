@@ -29,7 +29,7 @@ For more detailed help, click the `?` button in top right corner of the autopilo
        
 ## Terrain Following
 
-Only available on block 40 to 60
+TFR is only available on block 40 to 60
 
 Procedure:
 - Mount the AN/AAQ-13 LANTIRN Nav Pod on left fuselage pylon. (not needed in block 60)
@@ -39,3 +39,5 @@ Procedure:
 - Press ADV MODE (big square button above the AP controls)
 
 From the ALOW page ([[ICP|DED]] 2) you can change the altitude which it will try to keep when clearing peaks and ridges. Just edit TF ADV (MSL). Default is 500 ft.
+
+On [[MFD]] you can bring up the TFR page with additional info.
