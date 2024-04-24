@@ -16,6 +16,8 @@ This page is used to search SAMs and lock onto them with HARM (AGM-88, high spee
 - Look in the HUD that the rectangle is blinking
 - Fire
 
+![HAS MFD page](images/has-2.png)
+
 To reduce the 90 seconds: You can click on WIDE. RGHT means it will only scan on right side of your nose, LEFT the left side. CTR a small area straight ahead.
 
 There will a countdown listed that shows remaining time of current scan.
