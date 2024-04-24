@@ -13,6 +13,14 @@ Clicking on button (OSB) next to a station will select Store Management System p
 
 ![hsd](images/sms-1.png)
 
+From this page S-J page can also be accessed.
+
+## S-J page
+
+This will show jettisonable stores. By clicking on the OBS buttons stores can be selected.
+
+Once selected, enable master-arm and jettison the selected stores by pressing trigger.
+
 ## FCR Page
 See [[Radar|FCR]]
 
