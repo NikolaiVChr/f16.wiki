@@ -6,6 +6,6 @@ By clicking on TBLx, you can choose between tables of SAMs. There is 3 tables. W
 
 By clicking on UFC, the tables will be shown on the DED panel.
 
-![HAS MFD page](/images/has-1.png)
+![HAS MFD page](images/has-1.png)
 
 
