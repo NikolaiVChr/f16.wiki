@@ -156,6 +156,8 @@ Contacts is shown as PPI display. So like a top-down look on the radar field.
 
 This mode will only search for moving surface contacts.
 
+By clicking CNTL the setting GM SPD CUTOFF can be toggled between low (8-55 KT closure speeds) and high (16-75 KT closure speeds).
+
 ## FAQ
 
 **How do I know when TWS is about to lose a track?**
