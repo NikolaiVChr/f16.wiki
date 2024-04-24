@@ -86,6 +86,10 @@ If that happens, then either drop higher or change the arm delay (AD setting on 
 - Long-range guided cruise missile. Can be launched by inputting GPS coordinates in the "Program Target" dialog for the desired target. Max operational range is 200NM.
 Optimal release envelope: at or above FL220 and speed not exceeding M0.9.
 
+### AGM-88
+
+See [[HAS]] page.
+
 ## A/A missiles
 These are AIM-7 (Fox 1), AIM-120 (Fox 3) and AIM-9L, AIM-9M, AIM-9X (Fox 2).
 
