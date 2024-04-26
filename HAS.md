@@ -20,6 +20,8 @@ This page is used to search SAMs and lock onto them with HARM (AGM-88, high spee
 
 To reduce the 90 seconds: You can click on WIDE. RGHT means it will only scan on right side of your nose, LEFT the left side. CTR a small area straight ahead.
 
+Also tables with less emitters will scan faster. The button SRCH can be clicked to deselect emitters in the selected table to speed up scanning.
+
 There will a countdown listed that shows remaining time of current scan.
 The will also be a SCT counter for how many scans it has done.
 
