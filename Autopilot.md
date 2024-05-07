@@ -25,6 +25,8 @@ For more detailed help, click the `?` button in top right corner of the autopilo
 - Trim / AP DISC Switch enabled
 - When low speed warning tones sound
 - Banked or pitched more than 60 degrees.
+- Fly-by-wire system on standby gains.
+- A/P system damaged.
 
 ..this section may need more details
        
