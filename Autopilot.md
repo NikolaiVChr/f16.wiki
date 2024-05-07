@@ -24,6 +24,7 @@ For more detailed help, click the `?` button in top right corner of the autopilo
 - Manual Pitch Override (MPO) enabled
 - Trim / AP DISC Switch enabled
 - When low speed warning tones sound
+- Banked or pitched more than 60 degrees.
 
 ..this section may need more details
        
