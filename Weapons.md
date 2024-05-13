@@ -20,6 +20,7 @@ It has 3 settings
 The keyboard shortcut is `m`.
 
 ## Aiming the cannon
+The older models of F-16 have SNAP instead of EEGS, block 60 only have EEGS and the rest have both.
 ### EEGS
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to EEGS, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
 The sides of the funnel is computed for a 35 ft wingspan, so if you are aiming at a larger or smaller aircraft you need to compensate for that. The 35 ft wingspan can be changed on the MAN page in the [[DED]]. With radar lock, and at in-range distance there will also be an aimpoint in the funnel.
