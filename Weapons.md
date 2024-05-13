@@ -24,15 +24,19 @@ The older models of F-16 have SNAP instead of EEGS, block 60 only have EEGS and 
 ### EEGS
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to EEGS, a timer will start and after around two seconds you will get the Enhanced Envelope Gun Sight (EEGS) funnel on the [[HUD]]. Keep you targets wingtips so that they touch the sides of the funnel, and keep your aircraft attitude movement stable for around one second, then fire a burst. This will give you the best chance of hitting.
 The sides of the funnel is computed for a 35 ft wingspan, so if you are aiming at a larger or smaller aircraft you need to compensate for that. The 35 ft wingspan can be changed on the MAN page in the [[DED]]. With radar lock, and at in-range distance there will also be an aimpoint in the funnel.
+
 ![EEGS](images/eegs-1.png)
 ### SNAP
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to SNAP, a timer will start and after around two seconds you will get the Snapshoot line on the [[HUD]]. The line represent the path the gun shells will take. With radar lock, and at in-range distance there will also be an aimpoint on the line.
+
 ![SNAP](images/snap-1.png)
 ### STRF (Block 10, 30, 32 and YF)
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to STRF, fly near ground to get a pipper aim on the HUD, for prediction of where your rounds will hit. When there is a horizontal line above the pipper circle it means you are in range.
+
 ![STRF old](images/strf-2.png)
 ### STRF (Block 20, 40, 42, 50, 52 and 60)
 Once you have selected cannon and master-arm switch is ON and the MFD WPN page is set to STRF, fly near ground to get a pipper aim on the HUD, for prediction of where your rounds will hit. When there is an inner arc in the circle you are in range.
+
 ![STRF new](images/strf-1.png)
 ## Releasing A/G ordnance
 First, mount some armament. Secondly, make sure master arm (key 'm') is enabled. Thirdly select the arm (use 'w' key or click buttons 'A-A' or 'A-G' under the [[HUD]]). Fourthly make sure a target is designated, unless you want to use unguided bombs in CCIP mode, then a target is not needed.
