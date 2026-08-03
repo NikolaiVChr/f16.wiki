@@ -60,7 +60,7 @@ For guided weapons, an internal battery needs to be powered on before being able
 ![Example WPN page with CBU-87](images/wpn-1.png)
 
 #### CCRP details
-You need a lock, either with ground radar or [[TGP]] to use CCRP. On MFD WPN page switch to CCRP.
+You need a lock, either with [[ground radar|Radar-GM-Mode]] (with AI targets or MP targets) or [[TGP]] to use CCRP. On MFD WPN page switch to CCRP.
  
 If it is laser guided bombs, such as GBU-12/24 then laser must be armed also. Same applies for GBU-54 if you on WPN page has set it to GPS-LASR. Notice, if you fly too high then the laser wont arm, best is to be no higher than 15000 ft barometric.
 
@@ -72,7 +72,7 @@ You hold the trigger too late if the flight path marker blinks when you hold it.
 
 You should hold till after FPM starts blinking. And make sure FPM is on the vertical line until it starts blinking, keep adjusting to make that happen, then continue to hold it till all the ordnance you programmed it to drop has been released.
 
-No need to dive onto target, like often done in CCIP, just fly level above it.
+No need to dive onto target, like often done in CCIP, just fly level above it. Make sure to have enough altitude for the bomb to guide itself.
 
 ![CCRP](images/hud-9.png)
 
@@ -85,7 +85,7 @@ Aim the pipper onto the target and release. If it displays LOW next to the FPM, 
 
 If that happens, then either drop higher or change the arm delay (AD setting on WPN page). It can also help to fly slower, so you have more time to aim, before getting too low. Just beware that changing the arm delay can risk the bomb hitting yourself.
 
-![CCRP](images/hud-5.png)
+![CCIP](images/hud-5.png)
 
 ### AGM-84D Harpoon
 - Long range anti-ship, sea-skimming missile. It can be fired up to 120 NM distance from a locked target.
